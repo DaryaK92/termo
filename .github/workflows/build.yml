@@ -51,9 +51,20 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
-      - run: npm run dist:win
+      - name: Собрать установщик
+        shell: pwsh
         env:
           CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          $ErrorActionPreference = 'Continue'
+          npm run dist:win 2>&1 | Tee-Object -FilePath build-log.txt
+          $buildExitCode = $LASTEXITCODE
+          if ($buildExitCode -ne 0) {
+            $details = (Get-Content build-log.txt | Select-Object -Last 45) -join "`n"
+            $details = $details.Replace('%', '%25').Replace("`r", '%0D').Replace("`n", '%0A')
+            Write-Host "::error title=Ошибка сборки установщика::$details"
+            exit $buildExitCode
+          }
       - uses: actions/upload-artifact@v4
         with:
           name: termo-setup-windows-x64
