@@ -8,7 +8,7 @@
   "scripts": {
     "start": "electron .",
     "test:ui": "node --test tests/ui.test.cjs",
-    "dist:win": "electron-builder --win nsis --x64"
+    "dist:win": "electron-builder --win nsis --x64 --publish never"
   },
   "devDependencies": {
     "electron": "45.5.0",
@@ -17,7 +17,7 @@
   },
   "build": {
     "appId": "by.termo.catalog",
-    "productName": "Термо",
+    "productName": "Termo",
     "artifactName": "setup.${ext}",
     "directories": {
       "output": "dist"
@@ -42,7 +42,7 @@
       "allowToChangeInstallationDirectory": true,
       "createDesktopShortcut": true,
       "createStartMenuShortcut": true,
-      "shortcutName": "Термо",
+      "shortcutName": "Termo",
       "installerIcon": "desktop/assets/icon.ico",
       "uninstallerIcon": "desktop/assets/icon.ico"
     }
