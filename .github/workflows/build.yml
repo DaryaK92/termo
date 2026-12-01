@@ -141,7 +141,9 @@ jobs:
         run: |
           $ErrorActionPreference = 'Continue'
           New-Item -ItemType Directory -Force build/windows, build/pyinstaller | Out-Null
-          python -m PyInstaller --noconfirm --clean --onedir --name TermoBackend --distpath build/windows --workpath build/pyinstaller/work --specpath build/pyinstaller --paths . --hidden-import server.__main__ --hidden-import server.restore --add-data 'server/data;server/data' --add-data 'web;web' windows/server_entry.py 2>&1 | Tee-Object -FilePath freeze-log.txt
+          $seedDirectory = (Resolve-Path 'server/data').Path
+          $webDirectory = (Resolve-Path 'web').Path
+          python -m PyInstaller --noconfirm --clean --onedir --name TermoBackend --distpath build/windows --workpath build/pyinstaller/work --specpath build/pyinstaller --paths . --hidden-import server.__main__ --hidden-import server.restore --add-data "${seedDirectory};server/data" --add-data "${webDirectory};web" windows/server_entry.py 2>&1 | Tee-Object -FilePath freeze-log.txt
           if ($LASTEXITCODE -ne 0) {
             $detail = ((Get-Content freeze-log.txt | Select-Object -Last 20) -join ' ').Replace('%','%25')
             Write-Host "::error title=Сборка сервера::$detail"
