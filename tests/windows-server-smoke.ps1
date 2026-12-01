@@ -56,6 +56,16 @@ try {
   if (-not $client.WaitForExit(45000)) { Stop-Process -Id $client.Id -Force; throw 'Server manager smoke test timed out' }
   if ($client.ExitCode -ne 0) { $detail = Get-Content $err -Raw; throw "Server manager failed: $detail" }
 
+  # Reinstall over a live service: settings, access key, data and backups must survive.
+  $again = Start-Process -FilePath $installerPath -ArgumentList '/S' -PassThru
+  if (-not $again.WaitForExit(180000)) { Stop-Process -Id $again.Id -Force; throw 'Server reinstall timed out' }
+  if ($again.ExitCode -ne 0) { throw "Server reinstall failed with $($again.ExitCode)" }
+  $afterReinstall = Get-Content $configFile -Raw -Encoding utf8 | ConvertFrom-Json
+  if ($afterReinstall.access_key -ne $config.access_key) { throw 'Reinstall changed the access key' }
+  Wait-Health $base
+  $result = Invoke-RestMethod -Uri "$base/api/products?search=Windows%20installer%20smoke%20test" -Headers $headers
+  if ($result.total -ne 1 -or -not (Test-Path $backup.FullName)) { throw 'Reinstall did not preserve database and backup' }
+
   $uninstaller = Get-ChildItem $installPath -Filter 'Uninstall*.exe' | Select-Object -First 1
   if (-not $uninstaller) { throw 'Server uninstaller not found' }
   $remove = Start-Process -FilePath $uninstaller.FullName -ArgumentList '/S' -PassThru
@@ -64,7 +74,7 @@ try {
   if (Get-Service -Name TermoCatalogServer -ErrorAction SilentlyContinue) { throw 'Uninstall did not remove the service' }
   if (-not (Test-Path (Join-Path $dataPath 'catalog.sqlite3'))) { throw 'Uninstall must preserve server data' }
   if (-not (Test-Path $backup.FullName)) { throw 'Uninstall must preserve backups' }
-  Write-Host 'Server install, service, API, backup, restart, GUI and uninstall passed.'
+  Write-Host 'Server install, service, API, backup, restart, GUI, reinstall and uninstall passed.'
 }
 catch {
   $detail = $_.Exception.Message

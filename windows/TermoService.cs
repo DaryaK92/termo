@@ -52,6 +52,7 @@ internal static class Entry
                 if (args[0] == "--stop") { StopIfInstalled(); return 0; }
                 if (args[0] == "--status") { Console.WriteLine(Status()); return 0; }
                 if (args[0] == "--remove") { Remove(); return 0; }
+                if (args[0] == "--open-manager-as-admin") { OpenManagerAsAdmin(); return 0; }
                 return 2;
             }
             ServiceBase.Run(new TermoService());
@@ -62,6 +63,19 @@ internal static class Entry
             Console.Error.WriteLine(error.Message);
             return 1;
         }
+    }
+
+    private static void OpenManagerAsAdmin()
+    {
+        // Keep the Electron executable's manifest at asInvoker: its sandboxed
+        // Chromium children cannot launch with a requireAdministrator manifest.
+        string manager = Path.GetFullPath(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "..", "..", "TermoServer.exe"));
+        if (!File.Exists(manager)) throw new FileNotFoundException("Server manager not found", manager);
+        Process.Start(new ProcessStartInfo(manager) {
+            UseShellExecute = true,
+            Verb = "runas",
+            WorkingDirectory = Path.GetDirectoryName(manager)
+        });
     }
 
     private static int Status()

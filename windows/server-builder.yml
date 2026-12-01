@@ -18,7 +18,9 @@ extraResources:
     to: service/TermoService.exe
 win:
   icon: desktop/assets/icon.ico
-  requestedExecutionLevel: requireAdministrator
+  # The Chromium child processes must not inherit a requireAdministrator manifest.
+  # The manager requests elevation on demand before opening its window instead.
+  requestedExecutionLevel: asInvoker
   target:
     - target: nsis
       arch: [x64]

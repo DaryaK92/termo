@@ -1,6 +1,6 @@
 'use strict';
 
-const { app, BrowserWindow, Menu, ipcMain, clipboard, shell, net, session } = require('electron');
+const { app, BrowserWindow, Menu, ipcMain, clipboard, shell, net, session, dialog } = require('electron');
 const os = require('node:os');
 const fs = require('node:fs/promises');
 const path = require('node:path');
@@ -173,7 +173,20 @@ ipcMain.handle('server:open', async (event, kind) => {
   return true;
 });
 
-if (hasLock) app.whenReady().then(() => {
+if (hasLock) app.whenReady().then(async () => {
+  // Data are restricted to administrators. Request elevation only when the
+  // caller lacks access; keeping the executable asInvoker lets Chromium start
+  // its sandboxed children even in elevated sessions.
+  try { await fs.access(configPath()); }
+  catch (error) {
+    if (process.platform === 'win32' && ['EACCES', 'EPERM'].includes(error.code)) {
+      app.releaseSingleInstanceLock();
+      try { await run(serviceExe(), ['--open-manager-as-admin'], { windowsHide: true, timeout: 120000 }); }
+      catch (_) { dialog.showErrorBox('Термо — сервер', 'Для управления сервером необходимы права администратора. Подтвердите запрос Windows и повторите запуск.'); }
+      app.quit();
+      return;
+    }
+  }
   Menu.setApplicationMenu(null);
   session.defaultSession.setPermissionRequestHandler((_contents, _permission, callback) => callback(false));
   session.defaultSession.setPermissionCheckHandler(() => false);
