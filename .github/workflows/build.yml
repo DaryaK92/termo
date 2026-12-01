@@ -153,7 +153,9 @@ jobs:
           $framework = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319'
           $csc = Join-Path $framework 'csc.exe'
           $serviceReference = Join-Path $framework 'System.ServiceProcess.dll'
-          & $csc /nologo /target:exe /optimize+ /out:build/windows/TermoService.exe "/reference:$serviceReference" windows/TermoService.cs 2>&1 | Tee-Object -FilePath service-build-log.txt
+          $serviceSource = (Resolve-Path 'windows/TermoService.cs').Path
+          $serviceOutput = Join-Path (Resolve-Path 'build/windows').Path 'TermoService.exe'
+          & $csc /nologo /target:exe /optimize+ "/out:$serviceOutput" "/reference:$serviceReference" "$serviceSource" 2>&1 | Tee-Object -FilePath service-build-log.txt
           if ($LASTEXITCODE -ne 0) {
             $detail = ((Get-Content service-build-log.txt | Select-Object -Last 20) -join ' ').Replace('%','%25')
             Write-Host "::error title=Сборка службы Windows::$detail"
