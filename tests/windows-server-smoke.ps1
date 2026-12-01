@@ -68,7 +68,12 @@ try {
 
   $uninstaller = Get-ChildItem $installPath -Filter 'Uninstall*.exe' | Select-Object -First 1
   if (-not $uninstaller) { throw 'Server uninstaller not found' }
-  $remove = Start-Process -FilePath $uninstaller.FullName -ArgumentList '/S' -PassThru
+  # NSIS normally launches a temporary copy and its first process exits early.
+  # Like electron-builder's own upgrade path, copy it out and set _?= so we wait
+  # for the actual uninstaller and can check its real exit code.
+  $uninstallCopy = Join-Path $env:RUNNER_TEMP 'termo-server-uninstall.exe'
+  Copy-Item $uninstaller.FullName $uninstallCopy -Force
+  $remove = Start-Process -FilePath $uninstallCopy -ArgumentList "/S _?=$installPath" -PassThru
   if (-not $remove.WaitForExit(90000)) { Stop-Process -Id $remove.Id -Force; throw 'Uninstall timed out' }
   if ($remove.ExitCode -ne 0) { throw "Uninstall failed with $($remove.ExitCode)" }
   if (Get-Service -Name TermoCatalogServer -ErrorAction SilentlyContinue) { throw 'Uninstall did not remove the service' }
