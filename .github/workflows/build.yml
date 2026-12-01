@@ -60,10 +60,12 @@ jobs:
           npm run dist:win 2>&1 | Tee-Object -FilePath build-log.txt
           $buildExitCode = $LASTEXITCODE
           if ($buildExitCode -ne 0) {
-            $log = Get-Content build-log.txt
-            $matches = @($log | Select-String -Pattern 'error|failed|invalid|exit code|cannot execute|abort' -Context 1,4 | Select-Object -Last 8)
-            foreach ($match in $matches) {
-              $details = $match.ToString()
+            $log = Get-Content build-log.txt -Raw
+            $log = [regex]::Replace($log, '[ \t]{5,}', ' ')
+            $lines = $log -split "`r?`n"
+            $warnings = @($lines | Where-Object { $_ -match 'warning|error|failed|invalid|abort' } | Select-Object -Last 15)
+            foreach ($warning in $warnings) {
+              $details = $warning.Trim()
               if ($details.Length -gt 3000) { $details = $details.Substring(0, 3000) }
               $details = $details.Replace('%', '%25').Replace("`r", '%0D').Replace("`n", '%0A')
               Write-Host "::error title=Ошибка сборки установщика::$details"
