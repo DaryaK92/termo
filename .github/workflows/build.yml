@@ -40,8 +40,33 @@ jobs:
       - name: Проверить пользовательские сценарии
         run: npm run test:ui
 
+  container-smoke:
+    name: Проверка сервера в Docker
+    needs: test
+    runs-on: ubuntu-latest
+    env:
+      TERMO_ACCESS_KEY: ci-test-access-key-123456789
+      TERMO_BIND_ADDRESS: 127.0.0.1
+      TERMO_PORT: '18080'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Запуск, резервная копия и проверка сохранения после перезапуска
+        run: |
+          docker compose up -d --build --wait
+          python3 tests/container_smoke.py create
+          docker compose exec -T app python -m server --backup-now
+          docker compose exec -T app python -c "from pathlib import Path; assert list(Path('/data/backups').glob('termo-manual-*.sqlite3'))"
+          docker compose restart app
+          docker compose up -d --wait
+          python3 tests/container_smoke.py check
+      - name: Удалить тестовый контейнер
+        if: always()
+        run: |
+          docker compose logs --tail=30 app
+          docker compose down -v
+
   windows-installer:
-    name: Сборка setup.exe для Windows x64
+    name: Сборка установщика для Windows x64
     needs: test
     runs-on: windows-latest
     steps:
@@ -72,10 +97,24 @@ jobs:
             }
             exit $buildExitCode
           }
+      - name: Проверить установку и запуск клиента
+        shell: pwsh
+        run: |
+          $target = Join-Path $env:RUNNER_TEMP 'termo-smoke-install'
+          $installer = Start-Process -FilePath (Resolve-Path 'dist/Termo-setup.exe') -ArgumentList '/S', "/D=$target" -PassThru
+          if (-not $installer.WaitForExit(120000)) { Stop-Process -Id $installer.Id -Force; throw 'Installer timed out' }
+          if ($installer.ExitCode -ne 0) { throw "Installer exited with $($installer.ExitCode)" }
+          $exe = Join-Path $target 'Termo.exe'
+          if (-not (Test-Path $exe)) { throw "Installed client not found: $exe" }
+          $out = Join-Path $env:RUNNER_TEMP 'termo-smoke-out.txt'
+          $err = Join-Path $env:RUNNER_TEMP 'termo-smoke-err.txt'
+          $client = Start-Process -FilePath $exe -ArgumentList '--ci-smoke-test' -PassThru -RedirectStandardOutput $out -RedirectStandardError $err
+          if (-not $client.WaitForExit(45000)) { Stop-Process -Id $client.Id -Force; throw 'Client smoke test timed out' }
+          if ($client.ExitCode -ne 0) { Get-Content $err; throw "Client smoke test exited with $($client.ExitCode)" }
       - uses: actions/upload-artifact@v4
         with:
           name: termo-setup-windows-x64
-          path: dist/setup.exe
+          path: dist/Termo-setup.exe
           if-no-files-found: error
           retention-days: 30
 

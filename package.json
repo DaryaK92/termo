@@ -18,7 +18,7 @@
   "build": {
     "appId": "by.termo.catalog",
     "productName": "Termo",
-    "artifactName": "setup.${ext}",
+    "artifactName": "Termo-setup.${ext}",
     "directories": {
       "output": "dist"
     },

@@ -143,6 +143,30 @@ app.whenReady().then(async () => {
     { label: 'Правка', submenu: [ { role: 'undo', label: 'Отменить' }, { role: 'redo', label: 'Повторить' }, { type: 'separator' },
       { role: 'cut', label: 'Вырезать' }, { role: 'copy', label: 'Копировать' }, { role: 'paste', label: 'Вставить' }, { role: 'selectAll', label: 'Выделить всё' } ] },
   ]));
+  if (process.argv.includes('--ci-smoke-test')) {
+    // Exercise the installed application's real settings page and isolated IPC bridge.
+    showSettings();
+    const window = settingsWindow;
+    const timeout = setTimeout(() => { console.error('Settings page timed out'); app.exit(1); }, 20000);
+    window.webContents.once('did-fail-load', () => { clearTimeout(timeout); app.exit(1); });
+    window.webContents.once('did-finish-load', async () => {
+      try {
+        const result = await window.webContents.executeJavaScript(`(async () => ({
+          hasInput: !!document.querySelector('#server-url'),
+          hasForm: !!document.querySelector('#connection-form'),
+          saved: await window.termoSettings.get()
+        }))()`);
+        if (!result.hasInput || !result.hasForm || typeof result.saved !== 'string') throw new Error('Invalid settings page');
+        clearTimeout(timeout);
+        app.exit(0);
+      } catch (error) {
+        console.error('Settings smoke test failed:', error);
+        clearTimeout(timeout);
+        app.exit(1);
+      }
+    });
+    return;
+  }
   serverUrl = await readSettings();
   if (serverUrl) showCatalog(serverUrl); else showSettings();
 });
