@@ -1,0 +1,16 @@
+# Local databases, backup copies and secrets
+/data/
+.env
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Generated artifacts and dependencies
+node_modules/
+dist/
+build/
+.venv/
+.local/
+__pycache__/
+*.py[cod]
+.DS_Store

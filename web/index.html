@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Термо — каталог продукции</title>
+  <link rel="icon" href="/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div id="startup" class="startup"><span class="spinner"></span> Подключаемся к каталогу…</div>
+
+  <main id="login-view" class="login-view" hidden>
+    <div class="login-brand"><img src="/logo.svg" alt="" width="40" height="40"><div><strong>термо</strong><span>каталог продукции</span></div></div>
+    <div class="login-card">
+      <div class="login-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3M6 10h12v10H6z"/><path d="M12 14v2"/></svg></div>
+      <p class="eyebrow">ОБЩИЙ СПРАВОЧНИК</p>
+      <h1>Рады видеть вас</h1>
+      <p class="login-copy">Войдите, чтобы работать с каталогом товаров и производителей.</p>
+      <form id="login-form" autocomplete="off">
+        <label for="access-key">Ключ доступа</label>
+        <div class="input-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="m11 12 7-7 2 2-2 2 2 2-2 2-2-2-3 3"/></svg><input id="access-key" type="password" autocomplete="off" required placeholder="Введите ключ доступа"></div>
+        <p id="login-error" class="form-error" role="alert" hidden></p>
+        <button class="button button-primary login-submit" type="submit">Войти в каталог <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="login-hint">Ключ доступа можно получить у администратора сервера. Он не сохраняется после закрытия приложения.</p>
+      <p id="http-warning" class="login-warning" hidden>Соединение без HTTPS. Используйте его только в доверенной сети.</p>
+    </div>
+    <p class="login-footer">Данные доступны всем пользователям этого сервера</p>
+  </main>
+
+  <div id="app-view" class="app-shell" hidden>
+    <aside class="sidebar">
+      <div class="brand"><img src="/logo.svg" alt="" width="42" height="42"><div><strong>термо<span class="brand-dot">.</span></strong><span>каталог продукции</span></div></div>
+      <div class="sidebar-label">РАБОЧЕЕ ПРОСТРАНСТВО</div>
+      <nav class="navigation" aria-label="Основная навигация">
+        <button type="button" class="nav-item active" data-view="products" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Каталог товаров</span><span class="nav-arrow">›</span></button>
+        <button type="button" class="nav-item" data-view="manufacturers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg><span>Производители</span><span class="nav-arrow">›</span></button>
+      </nav>
+      <div class="sidebar-space"></div>
+      <div class="sidebar-note"><div class="sidebar-note-icon">✳</div><strong>Всё в одном месте</strong><p>Терморежимы, ADR и условия для вашей работы.</p></div>
+      <div class="sidebar-bottom"><div class="connection"><span class="status-dot"></span><div><strong id="connection-label">Сервер подключён</strong><small>Общий каталог</small></div></div><button id="logout" class="logout" type="button" title="Выйти" aria-label="Выйти"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v2M14 8l4 4-4 4M7 12h11"/></svg></button></div>
+    </aside>
+
+    <div class="workspace">
+      <header class="topbar"><div class="breadcrumb"><span>Рабочее пространство</span><span class="crumb-divider">/</span><strong id="breadcrumb-current">Каталог товаров</strong></div><div class="topbar-right"><span class="topbar-dot"></span> Общий справочник <span class="avatar" aria-hidden="true">Т</span></div></header>
+      <main class="main-content">
+        <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span> СПРАВОЧНИК ПРОДУКЦИИ</div><h1 id="page-title">Каталог товаров</h1><p id="page-description">Вся информация о товарах и условиях перевозки — в одном месте.</p></div><button id="add-main" class="button button-primary" type="button"><span class="plus">＋</span><span id="add-main-label">Добавить товар</span></button></div>
+
+        <section class="stats" aria-label="Обзор каталога">
+          <button class="stat-card" type="button" data-stat="all"><span class="stat-top"><span>ВСЕГО ТОВАРОВ</span><span class="stat-icon icon-green"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 7 8-4 8 4v10l-8 4-8-4zM4 7l8 4 8-4M12 11v10"/></svg></span></span><strong id="stat-products">—</strong><small>позиций в каталоге <span>↗</span></small></button>
+          <button class="stat-card" type="button" data-stat="manufacturers"><span class="stat-top"><span>ПРОИЗВОДИТЕЛИ</span><span class="stat-icon icon-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-5h6v5M9 10h.01M15 10h.01"/></svg></span></span><strong id="stat-manufacturers">—</strong><small>в справочнике <span>↗</span></small></button>
+          <button class="stat-card" type="button" data-stat="ref"><span class="stat-top"><span>ТЕРМОРЕЖИМ · REF</span><span class="stat-icon icon-violet"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14.2V5a2 2 0 0 1 4 0v9.2a4 4 0 1 1-4 0ZM12 10v7"/></svg></span></span><strong id="stat-ref">—</strong><small>с пометкой REF <span>↗</span></small></button>
+          <button class="stat-card" type="button" data-stat="un"><span class="stat-top"><span>ADR · НОМЕР UN</span><span class="stat-icon icon-amber"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2.5 20h19L12 3ZM12 9v5M12 17h.01"/></svg></span></span><strong id="stat-un">—</strong><small>с номером UN <span>↗</span></small></button>
+        </section>
+        <p class="stats-note">REF и UN считаются по текстовым пометкам. Сверяйте условия с актуальной документацией.</p>
+
+        <section id="products-view" class="catalog-card" aria-labelledby="products-heading">
+          <div class="card-heading"><div><div class="section-kicker">СПРАВОЧНИК</div><h2 id="products-heading">Все товары <span id="products-count" class="count-badge">0</span></h2><p>Поиск и информация по каждой позиции</p></div><button id="refresh-products" class="icon-button refresh-button" type="button" aria-label="Обновить список" title="Обновить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M5.6 9a7 7 0 0 1 11.9-2L20 12M4 12l2.5 5A7 7 0 0 0 18.4 15"/></svg></button></div>
+          <div class="filters"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">Поиск товаров</span><input id="product-search" type="search" placeholder="Название, производитель, HS-код…" maxlength="500"></label><label class="select-wrap"><span class="sr-only">Производитель</span><select id="manufacturer-filter"><option value="">Все производители</option></select></label><label class="select-wrap marker-filter"><span class="sr-only">Пометка</span><select id="marker-filter"><option value="all">Все пометки</option><option value="ref">Терморежим: REF</option><option value="un">ADR: номер UN</option></select></label><button id="reset-filters" class="reset-button" type="button">Сбросить</button></div>
+          <div class="table-scroll"><table class="data-table product-table"><thead><tr><th>НОМЕНКЛАТУРА</th><th>ПРОИЗВОДИТЕЛЬ</th><th>ЕД.</th><th>ТЕРМОРЕЖИМ</th><th>ADR</th><th>HS КОД</th><th><span class="sr-only">Действия</span></th></tr></thead><tbody id="products-body"></tbody></table><div id="products-empty" class="empty-state" hidden><div class="empty-icon">⌕</div><strong>Ничего не найдено</strong><p>Попробуйте изменить запрос или сбросить фильтры.</p></div></div>
+          <div class="pagination"><p id="products-range">Загрузка…</p><div><button id="previous-page" class="page-button" type="button" aria-label="Предыдущая страница">←</button><span id="page-number" class="page-number">1</span><button id="next-page" class="page-button" type="button" aria-label="Следующая страница">→</button></div></div>
+        </section>
+
+        <section id="manufacturers-view" class="catalog-card" aria-labelledby="manufacturers-heading" hidden>
+          <div class="card-heading"><div><div class="section-kicker">СПРАВОЧНИК</div><h2 id="manufacturers-heading">Производители <span id="manufacturers-count" class="count-badge">0</span></h2><p>Компании и связанные с ними товары</p></div><button id="refresh-manufacturers" class="icon-button refresh-button" type="button" aria-label="Обновить список" title="Обновить"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5M5.6 9a7 7 0 0 1 11.9-2L20 12M4 12l2.5 5A7 7 0 0 0 18.4 15"/></svg></button></div>
+          <div class="filters"><label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><span class="sr-only">Поиск производителей</span><input id="manufacturer-search" type="search" placeholder="Поиск по названию или примечанию…" maxlength="500"></label><button id="reset-manufacturers" class="reset-button" type="button">Сбросить</button></div>
+          <div class="table-scroll"><table class="data-table manufacturer-table"><thead><tr><th>ПРОИЗВОДИТЕЛЬ</th><th>ТОВАРОВ</th><th>ПРИМЕЧАНИЕ</th><th><span class="sr-only">Действия</span></th></tr></thead><tbody id="manufacturers-body"></tbody></table><div id="manufacturers-empty" class="empty-state" hidden><div class="empty-icon">⌕</div><strong>Ничего не найдено</strong><p>Попробуйте изменить поисковый запрос.</p></div></div>
+          <div class="pagination"><p id="manufacturers-range">Загрузка…</p><div class="table-hint">Нажмите на производителя, чтобы изменить данные</div></div>
+        </section>
+        <footer class="workspace-footer"><span>ТЕРМО <span>·</span> КАТАЛОГ ПРОДУКЦИИ</span><span>Данные сохраняются на сервере</span></footer>
+      </main>
+    </div>
+  </div>
+
+  <dialog id="product-dialog" class="modal">
+    <form id="product-form">
+      <div class="modal-head"><div><p class="section-kicker">КАРТОЧКА ТОВАРА</p><h2 id="product-dialog-title">Новый товар</h2><p>Заполните информацию о позиции.</p></div><button class="icon-button close-dialog" type="button" aria-label="Закрыть">×</button></div>
+      <div class="modal-body form-grid">
+        <label class="field field-wide">Наименование <span class="required">*</span><input name="name" maxlength="300" required placeholder="Например, Amphotensid AB"></label>
+        <div class="field field-wide"><div class="field-label-row"><label for="product-manufacturer">Производитель <span class="required">*</span></label><button id="add-manufacturer-inline" class="text-button" type="button">＋ Новый производитель</button></div><select name="manufacturer_id" id="product-manufacturer" required><option value="">Выберите производителя</option></select></div>
+        <label class="field">Единица измерения<input name="unit" maxlength="40" placeholder="Например, кг"></label><label class="field">HS код<input name="hs_code" maxlength="100" placeholder="Например, 3905910000"></label>
+        <label class="field field-wide">Терморежим<textarea name="temperature" maxlength="12000" rows="3" placeholder="Условия хранения и перевозки"></textarea></label>
+        <label class="field">ADR<textarea name="adr" maxlength="2000" rows="3" placeholder="Классификация ADR"></textarea></label><label class="field">Нетарифные меры<textarea name="non_tariff_measures" maxlength="5000" rows="3" placeholder="Например, сертификат"></textarea></label>
+        <label class="field field-wide">Примечание<textarea name="notes" maxlength="12000" rows="3" placeholder="Дополнительные сведения"></textarea></label>
+      </div>
+      <p id="product-form-error" class="form-error modal-error" role="alert" hidden></p>
+      <div class="modal-actions"><span><span class="required">*</span> Обязательные поля</span><div><button class="button button-secondary close-dialog" type="button">Отмена</button><button class="button button-primary" type="submit">Сохранить товар</button></div></div>
+    </form>
+  </dialog>
+
+  <dialog id="manufacturer-dialog" class="modal modal-small">
+    <form id="manufacturer-form">
+      <div class="modal-head"><div><p class="section-kicker">КАРТОЧКА ПРОИЗВОДИТЕЛЯ</p><h2 id="manufacturer-dialog-title">Новый производитель</h2><p>Данные будут доступны всем пользователям.</p></div><button class="icon-button close-dialog" type="button" aria-label="Закрыть">×</button></div>
+      <div class="modal-body form-grid"><label class="field field-wide">Название <span class="required">*</span><input name="name" maxlength="300" required placeholder="Название компании"></label><label class="field field-wide">Примечание<textarea name="notes" maxlength="12000" rows="4" placeholder="Дополнительные сведения"></textarea></label></div>
+      <p id="manufacturer-form-error" class="form-error modal-error" role="alert" hidden></p>
+      <div class="modal-actions"><span id="manufacturer-required"><span class="required">*</span> Обязательное поле</span><button id="delete-manufacturer" class="button button-danger" type="button" hidden>Удалить</button><div><button class="button button-secondary close-dialog" type="button">Отмена</button><button class="button button-primary" type="submit">Сохранить</button></div></div>
+    </form>
+  </dialog>
+
+  <dialog id="detail-dialog" class="drawer">
+    <div class="drawer-head"><div><p class="section-kicker">КАРТОЧКА ТОВАРА</p><h2 id="detail-name"></h2><p id="detail-manufacturer"></p></div><button class="icon-button close-dialog" type="button" aria-label="Закрыть">×</button></div>
+    <div id="detail-content" class="detail-content"></div>
+    <div class="drawer-actions"><button id="delete-product" class="button button-danger" type="button">Удалить</button><button id="edit-product" class="button button-primary" type="button">Редактировать</button></div>
+  </dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'">
+  <title>Подключение — Термо</title>
+  <link rel="stylesheet" href="settings.css">
+  <script src="settings.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="brand"><img src="../web/logo.svg" width="42" height="42" alt=""><div><strong>термо<span>.</span></strong><small>каталог продукции</small></div></div>
+    <div class="card">
+      <div class="eyebrow">ПЕРВЫЙ ШАГ</div>
+      <h1>Подключение к серверу</h1>
+      <p>Укажите адрес общего каталога, который предоставил ваш администратор.</p>
+      <form id="connection-form">
+        <label for="server-url">Адрес сервера</label>
+        <input id="server-url" type="url" required autocomplete="url" placeholder="https://catalog.example.com">
+        <p class="hint">Например: https://catalog.company.by<br>В локальной сети допускается адрес с http://.</p>
+        <p id="error" class="error" role="alert" hidden></p>
+        <button type="submit">Подключиться <span>→</span></button>
+      </form>
+    </div>
+    <p class="footer">Позже адрес можно изменить в меню «Подключение».</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,5523 @@
+{
+  "source": "Производители и товары - adr, терморежим.xls",
+  "sheet": "Лист_1",
+  "manufacturers": [
+    {
+      "name": "ZSI",
+      "notes": "",
+      "source_row": 2,
+      "products": [
+        {
+          "name": "Amphotensid AB RSPO-MB",
+          "unit": "кг",
+          "temperature": "REF *Melting point / freezing point < 0 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 3
+        },
+        {
+          "name": "Amphotensid B4/C/TEN AMP",
+          "unit": "кг",
+          "temperature": "REF *Melting point / freezing point < -5 °C / Storage at room temperature (15°C-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 4
+        },
+        {
+          "name": "Amphotensid COX/MC",
+          "unit": "кг",
+          "temperature": "REF *Melting point / freezing point < 0 °C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 5
+        },
+        {
+          "name": "Amphotensid GB 2009 CONC",
+          "unit": "кг",
+          "temperature": "REF *Melting point / freezing point < 0 °C / Storage at room temperature (15°C-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 6
+        },
+        {
+          "name": "Protelan NMF",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15°C-25°C). Do not store at temperature higher than 40°C. Protect from heat and humidity.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 7
+        },
+        {
+          "name": "Purton CFD",
+          "unit": "кг",
+          "temperature": "The product is stable under normal conditions of use and storage (15°C - 30°C). Do not store at temperatures above 30°C for an extended period. Melting point / freezing point -7°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 8
+        },
+        {
+          "name": "Protelan LS 9011/SL at high pH",
+          "unit": "",
+          "temperature": "REF *Storage 10°C and higher. Don’t keep at temperature higher than 40°C for a long time, product could become yellow. Melting point / freezing point < 0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 9
+        },
+        {
+          "name": "Sebumol PGPR",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) / Melting point / freezing point 18°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 10
+        },
+        {
+          "name": "Setacin 103 Spezial NP",
+          "unit": "кг",
+          "temperature": "REF",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 11
+        },
+        {
+          "name": "Sulfetal C 90/С",
+          "unit": "кг",
+          "temperature": "нет Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 12
+        },
+        {
+          "name": "SULFETAL LT",
+          "unit": "кг",
+          "temperature": "REF *It is recommended to store the product in cool and well ventilated premises at temperatures higher than 5°C. / Melting point / freezing point < 0 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 13
+        },
+        {
+          "name": "ZETEMOL 2IS",
+          "unit": "кг",
+          "temperature": "REF *Store the product in the well sealed original containers, in a dry place and far from any heat source at room temperature (15°C-30°C). / Pour point: < 0°C (average -3°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 14
+        },
+        {
+          "name": "ZETEMOL AB",
+          "unit": "кг",
+          "temperature": "Pour point: < -10°C / The product is stable in normal conditions of use and storage (15°C - 25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 15
+        },
+        {
+          "name": "Zetemol AL - RSPO – MB/TEM AL",
+          "unit": "кг",
+          "temperature": "REF *Melting point / freezing point 9°C / The product is stable in normal conditions of use and storage (15 ° C - 25 ° C) / At temperatures lower than 20°C product can solidify. The material can be restored to its original conditions just by a light heating at 30°C. Always homogenize before using.",
+          "adr": "UN3082 Class 9 PGIII",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 16
+        },
+        {
+          "name": "Zetemol HE",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15°C-30°C). At temperatures lower than 0°C the product can become turbid. The material can be restored to its original appearance by indirect heating at 30°C-40°C and stirring. This doesn’t affect the quality of the product. Homogenize before using. Protect from direct sunlight.                                        Melting point / freezing point < 0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 17
+        },
+        {
+          "name": "ZETEMOL OC",
+          "unit": "кг",
+          "temperature": "Store the product in the well sealed original containers, in a dry place and far from any heat source at room temperature (15°C-25°C). \nAt temperatures below 10°C and on prolonged storage product can become turbid. The material can be restored to its original appearance by indirect heating at 30°C-40°C and stirring. This doesn’t affect the quality of the product. Avoid overheating. \nYou can heat product till 40°C under stirring but only till original appearance is restored. Colour can increase. Homogenize before using.             Melting point / freezing point < -10°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 18
+        },
+        {
+          "name": "ZETEMOL OE RSPO-MB",
+          "unit": "кг",
+          "temperature": "Store in cool and adequately ventilated premises at room temperature (15°C-30°C), maintaining the containers well sealed. Do not store at temperature higher than 30°C, protect from light and humidity. Melting point / freezing point < -10°C / Pour point: < 0°C (average -8°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 19
+        },
+        {
+          "name": "ZETEMOL OP - RSPO - MB",
+          "unit": "кг",
+          "temperature": "REF *Store the product in the well sealed original containers, in a dry place and far from any heat source at room temperature (15°C-25°C). / Melting point / freezing point < 2°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 20
+        },
+        {
+          "name": "ZETEMOL OS - RSPO - MB",
+          "unit": "кг",
+          "temperature": "REF *Store in cool and adequately ventilated premises at room temperature (15°C-25°C), maintaining the containers well sealed. Do not store at temperature higher than 30°C, protect from light, oxidation and humidity. Homogenize before using. / Melting point / freezing point < 8°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 21
+        },
+        {
+          "name": "ZETESOL 270/N",
+          "unit": "",
+          "temperature": "REF *Store at room temperature (15°C - 25°C). Protect from cold and temperature higher than 40°C. Melting point / freezing point < 15°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 22
+        },
+        {
+          "name": "ZETESOL LA 370",
+          "unit": "кг",
+          "temperature": "REF *The product is stable and it maintains its appearance till 5°C.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 23
+        }
+      ]
+    },
+    {
+      "name": "Erca Wilmar Cosmetic Ingredients S.R.L.",
+      "notes": "",
+      "source_row": 24,
+      "products": [
+        {
+          "name": "Ercamuls AE V/FD",
+          "unit": "кг",
+          "temperature": "*Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point 53,5 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 25
+        },
+        {
+          "name": "Ercamuls LF 10 V/FD",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C.The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 26
+        },
+        {
+          "name": "Ercamuls LF65 V/FD",
+          "unit": "кг",
+          "temperature": "*Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage.  Melting point/freezing point 59 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 27
+        },
+        {
+          "name": "Ercamuls NF V/FD",
+          "unit": "кг",
+          "temperature": "*Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point 55 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 28
+        },
+        {
+          "name": "Ercamuls S 721 V/FD",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C.The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 29
+        },
+        {
+          "name": "Ercarel CC V/FD",
+          "unit": "кг",
+          "temperature": "Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point < -15°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 30
+        },
+        {
+          "name": "ERCAREL DBA",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C.The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 31
+        },
+        {
+          "name": "Ercarel DOE V MB",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C.The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 32
+        },
+        {
+          "name": "Ercarel MM V",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C.The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 33
+        },
+        {
+          "name": "Ercarel SHO V/FD",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 34
+        },
+        {
+          "name": "Ercasol 13 LH FD",
+          "unit": "кг",
+          "temperature": "Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point <-10°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 35
+        },
+        {
+          "name": "Ercasorb MLE V/FD",
+          "unit": "кг",
+          "temperature": "Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point < -15 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 36
+        },
+        {
+          "name": "Ercasorb MOE V/FD",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 37
+        },
+        {
+          "name": "Ercawax CS25 V/FD",
+          "unit": "кг",
+          "temperature": "нет *Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point/freezing point - not available",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 38
+        },
+        {
+          "name": "Ercawax GMS SE V MB",
+          "unit": "кг",
+          "temperature": "Store in a dry place, temperature 25 °C max. Melting point / freezing point 59°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 39
+        },
+        {
+          "name": "Ercawax GMS V",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 40
+        },
+        {
+          "name": "Ercawax HCO 40 V/FD special",
+          "unit": "кг",
+          "temperature": "Stored at temperatures below 35°C. The product is stable in normal conditions of use and storage. Melting point / freezing point < 10 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 41
+        },
+        {
+          "name": "ERCANOL CS 30/70 V",
+          "unit": "",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 42
+        },
+        {
+          "name": "ERCAWAX CS 6 V/FD",
+          "unit": "",
+          "temperature": "нет",
+          "adr": "UN3077, class 9, PG III",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 43
+        }
+      ]
+    },
+    {
+      "name": "Sharon  Laboratories Ltd",
+      "notes": "",
+      "source_row": 44,
+      "products": [
+        {
+          "name": "Phenoxyethanol",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 45
+        },
+        {
+          "name": "Propyl Paraben",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 46
+        },
+        {
+          "name": "Sharomix 701",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 47
+        },
+        {
+          "name": "Sharomix 703",
+          "unit": "",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 48
+        },
+        {
+          "name": "Sharomix 705",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 49
+        },
+        {
+          "name": "Sharomix 706",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 50
+        },
+        {
+          "name": "Sharomix 713",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 51
+        },
+        {
+          "name": "Sharomix 824",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 52
+        },
+        {
+          "name": "Sharomix AM 24",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 53
+        },
+        {
+          "name": "Sharomix BEG",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 54
+        },
+        {
+          "name": "Sharomix CР 10",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 55
+        },
+        {
+          "name": "Sharomix 708",
+          "unit": "",
+          "temperature": "REF",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 56
+        },
+        {
+          "name": "Sharomix DMP",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 57
+        },
+        {
+          "name": "Sharomix EG 10",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 58
+        },
+        {
+          "name": "Sharomix HMG",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 59
+        },
+        {
+          "name": "Sharomix MCI II",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "UN3265",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 60
+        },
+        {
+          "name": "Sharomix TEC",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 61
+        },
+        {
+          "name": "Sodium Methyl Paraben",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 62
+        },
+        {
+          "name": "Triethyl Citrate",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 63
+        }
+      ]
+    },
+    {
+      "name": "KOEL Colours Private Limited",
+      "notes": "",
+      "source_row": 64,
+      "products": [
+        {
+          "name": "GNM-530 (Glimmerz Gold)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 65
+        },
+        {
+          "name": "GSM-0331 (Glimmerz Bright Gold Sparkle)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 66
+        },
+        {
+          "name": "KOELEX SM",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 67
+        },
+        {
+          "name": "Koelin-607R",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 68
+        },
+        {
+          "name": "Koelin-702 (Mica)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 69
+        },
+        {
+          "name": "Koelin-903",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 70
+        },
+        {
+          "name": "Koelin-910",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 71
+        },
+        {
+          "name": "Koelin-929",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 72
+        },
+        {
+          "name": "Koelor-041",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 73
+        },
+        {
+          "name": "Koelor-112 BL",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 74
+        },
+        {
+          "name": "Koelor-511",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 75
+        },
+        {
+          "name": "Koelor-511/20 BL",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 76
+        },
+        {
+          "name": "Koelos-041",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 77
+        },
+        {
+          "name": "Koelow-002",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 78
+        },
+        {
+          "name": "Koelow-005",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 79
+        },
+        {
+          "name": "Koelow-033",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 80
+        },
+        {
+          "name": "Koelow-082",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 81
+        },
+        {
+          "name": "Koelow-147",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 82
+        },
+        {
+          "name": "Koelow-186",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 83
+        },
+        {
+          "name": "Koelow-201",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 84
+        },
+        {
+          "name": "Koelow-255",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 85
+        },
+        {
+          "name": "Koelow-325",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 86
+        },
+        {
+          "name": "Koelow-351",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 87
+        },
+        {
+          "name": "Koelow-850",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 88
+        },
+        {
+          "name": "Koelow-851",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 89
+        },
+        {
+          "name": "Koelow-901",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 90
+        },
+        {
+          "name": "Kosperse - 003",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 91
+        },
+        {
+          "name": "Kosperse - 007",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "UN 1325",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 92
+        },
+        {
+          "name": "Sparsh - 1188 CS",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 93
+        },
+        {
+          "name": "Sparsh - 1910 CS",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 94
+        },
+        {
+          "name": "Sparsh - 1919 CS",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 95
+        },
+        {
+          "name": "Sparsh - 1929 CS",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 96
+        },
+        {
+          "name": "Sparsh - 1999 CS",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 97
+        },
+        {
+          "name": "Sparsh - 1910 ST",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 98
+        },
+        {
+          "name": "Sparsh - 1919 ST",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 99
+        },
+        {
+          "name": "Sparsh - 1929 ST",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 100
+        },
+        {
+          "name": "Sparsh - 1999 ST",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 101
+        },
+        {
+          "name": "Target SA",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 102
+        }
+      ]
+    },
+    {
+      "name": "Interfat Natural Oils",
+      "notes": "",
+      "source_row": 103,
+      "products": [
+        {
+          "name": "Apricot Kernel Oil Refined",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 104
+        },
+        {
+          "name": "Avocado oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 105
+        },
+        {
+          "name": "Coconut oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 106
+        },
+        {
+          "name": "Grape seed oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 107
+        },
+        {
+          "name": "Linseed oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 108
+        },
+        {
+          "name": "Macadamianut oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 109
+        },
+        {
+          "name": "Olive oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 110
+        },
+        {
+          "name": "Peach Kernel oil refined",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 111
+        },
+        {
+          "name": "Shea butter, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 112
+        },
+        {
+          "name": "Soybean Oil Refined",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 113
+        },
+        {
+          "name": "SQUALANE OLIVE",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 114
+        },
+        {
+          "name": "Sunflower oil, ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 115
+        },
+        {
+          "name": "Sweet Almond Oil, Ref",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 116
+        },
+        {
+          "name": "Wheat germ oil, refined",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 117
+        }
+      ]
+    },
+    {
+      "name": "WILMAR",
+      "notes": "",
+      "source_row": 118,
+      "products": [
+        {
+          "name": "FATTY ALCOHOL WILFAROL 1618 30/70",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 119
+        },
+        {
+          "name": "WILFARESTER IPM",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 120
+        },
+        {
+          "name": "Wilfarester IPP",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 121
+        },
+        {
+          "name": "Wilfarester MCT",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 122
+        }
+      ]
+    },
+    {
+      "name": "SNF",
+      "notes": "",
+      "source_row": 123,
+      "products": [
+        {
+          "name": "Flocare C 111",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 0",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 124
+        },
+        {
+          "name": "Flocare C 122 PF",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 0",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 125
+        },
+        {
+          "name": "Flocare C107",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 0",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 126
+        },
+        {
+          "name": "Flocare DE 15 A",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 0",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 127
+        },
+        {
+          "name": "Flocare ET 305",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 5°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 128
+        },
+        {
+          "name": "Flocare ET 58",
+          "unit": "кг",
+          "temperature": "0°C до 40°C. Если случайно продукт заморозился, необходимо его разморозить, поместив барабан в теплую воду тщательно перемешивая",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 129
+        },
+        {
+          "name": "Flocare ET 76",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 5°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 130
+        },
+        {
+          "name": "Flocare ET1737GPG",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 5°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 131
+        },
+        {
+          "name": "Flocare PSD 100",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 132
+        },
+        {
+          "name": "Flocare PSD 1037",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 133
+        },
+        {
+          "name": "Flocare SK 403",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 134
+        },
+        {
+          "name": "Flocare SK 410",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 135
+        },
+        {
+          "name": "Flocare SK 425",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 136
+        },
+        {
+          "name": "Flogel FG 1000",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 137
+        },
+        {
+          "name": "FLOSOFT CCP",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 5°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 138
+        },
+        {
+          "name": "Flosoft FS 222",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) - не замораживать, замерзает ниже 5°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 139
+        }
+      ]
+    },
+    {
+      "name": "JIANGSU DYNAMIC CHEMICAL CO.,LTD",
+      "notes": "",
+      "source_row": 140,
+      "products": [
+        {
+          "name": "DIPROPYLENE GLYCOL MONOMETHYL ETHER (DPM)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 141
+        }
+      ]
+    },
+    {
+      "name": "Henry Lamotte Oils GmbH",
+      "notes": "",
+      "source_row": 142,
+      "products": [
+        {
+          "name": "Almond oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 143
+        },
+        {
+          "name": "Aloe Vera powder 200:1",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "фито сертификат",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 144
+        },
+        {
+          "name": "Babassu oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 145
+        },
+        {
+          "name": "Castor oil, pharm., refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 146
+        },
+        {
+          "name": "Cocoa Butter pellets",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 147
+        },
+        {
+          "name": "Coconut oil",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 148
+        },
+        {
+          "name": "Corn Oil Refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 149
+        },
+        {
+          "name": "Groundnut oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 150
+        },
+        {
+          "name": "Hemp Oil Pressed",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 151
+        },
+        {
+          "name": "Laurel oil",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 152
+        },
+        {
+          "name": "Linseed oil, refined, food grade stab. with vitamin E",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 153
+        },
+        {
+          "name": "Linseed oil, refined, with vitamin E",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 154
+        },
+        {
+          "name": "Mackadamianut oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 155
+        },
+        {
+          "name": "MANGO BUTTER",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 156
+        },
+        {
+          "name": "Olive oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 157
+        },
+        {
+          "name": "Rice Bran Oil refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 158
+        },
+        {
+          "name": "Safflower oil, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 159
+        },
+        {
+          "name": "Sesame oil pressed, organic production",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 160
+        },
+        {
+          "name": "SHEA BUTTER, refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 161
+        },
+        {
+          "name": "Shea butter, refined, organic",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 162
+        },
+        {
+          "name": "Walnut Oil refined",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 163
+        },
+        {
+          "name": "WHEAT GERM OIL, REFINED",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 164
+        }
+      ]
+    },
+    {
+      "name": "Guangzhou Yasbo Commerce Co.,ltd",
+      "notes": "",
+      "source_row": 165,
+      "products": [
+        {
+          "name": "Yasoil SBW",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 166
+        },
+        {
+          "name": "Yasoil 300PI",
+          "unit": "кг",
+          "temperature": "нет                                                                     *pour point around 6℃,lower than this temperature it will congeal,upon heating or returning to above 25℃ it will\nrevert to fluid state again, this process will not influence its quality",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 167
+        },
+        {
+          "name": "Yasoil HPD",
+          "unit": "кг",
+          "temperature": "нет                                                                      *pour point ≤-12℃,lower than this temperature it will congeal,upon heating or returning to above 25℃ it will revert to fluid state again, this process will not influence its quality",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 168
+        },
+        {
+          "name": "Yasoil 543",
+          "unit": "кг",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 169
+        }
+      ]
+    },
+    {
+      "name": "JIANGSU PRITTY NEW MATERIAL CO., LTD",
+      "notes": "",
+      "source_row": 170,
+      "products": [
+        {
+          "name": "Перламутровый пигмент серебристо-белый Iridesium 100 N",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 171
+        }
+      ]
+    },
+    {
+      "name": "Maple Biotech Pvt. Ltd.",
+      "notes": "",
+      "source_row": 172,
+      "products": [
+        {
+          "name": "Calcium Stearate",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 173
+        },
+        {
+          "name": "Croscarmellose sodium",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 174
+        },
+        {
+          "name": "Magnesium Stearate",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 175
+        },
+        {
+          "name": "Microcrystalline cellulose 101",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 176
+        },
+        {
+          "name": "Microcrystalline cellulose 200",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 177
+        },
+        {
+          "name": "Sodium Starch Glycolate",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 178
+        }
+      ]
+    },
+    {
+      "name": "VVF (India) limited",
+      "notes": "",
+      "source_row": 179,
+      "products": [
+        {
+          "name": "Vegarol 1618 TA (CETO STEARYL ALCOHOL)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 180
+        }
+      ]
+    },
+    {
+      "name": "JIANGXI BROTHER PHARMACEUTICAL CO., LTD",
+      "notes": "",
+      "source_row": 181,
+      "products": [
+        {
+          "name": "DEXPANTHENOL 75",
+          "unit": "кг",
+          "temperature": "2°C - 25°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "2936240000",
+          "notes": "",
+          "source_row": 182
+        },
+        {
+          "name": "Niacinamide",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 183
+        }
+      ]
+    },
+    {
+      "name": "Accent Microcell Ltd",
+      "notes": "",
+      "source_row": 184,
+      "products": [
+        {
+          "name": "CROSCARMELLOSE SODIUM BP/USP ACROCELL R",
+          "unit": "кг",
+          "temperature": "Стандартный",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "3912.31",
+          "notes": "",
+          "source_row": 185
+        },
+        {
+          "name": "MICROCRYSTALLINE CELLULOSE 102",
+          "unit": "кг",
+          "temperature": "Стандартный",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "3912.90",
+          "notes": "",
+          "source_row": 186
+        }
+      ]
+    },
+    {
+      "name": "Hangzhou Huaxiong Chemical Co., Ltd  (sinorise)",
+      "notes": "",
+      "source_row": 187,
+      "products": [
+        {
+          "name": "Silicone 100 (DM100-350)",
+          "unit": "кг",
+          "temperature": "нет *-40°C to 50°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "For silicone emulsion products, special attention should be paid to temperature conditions during both transportation and storage. They must be protected from freezing, and the temperature should not fall below 0°C.",
+          "source_row": 188
+        },
+        {
+          "name": "Silicone 100 (DM100-5)",
+          "unit": "кг",
+          "temperature": "нет *-40°C to 50°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 189
+        },
+        {
+          "name": "Silicone AS193 (AS193)",
+          "unit": "кг",
+          "temperature": "REF (5°C to 30°C (optimal range))",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 190
+        },
+        {
+          "name": "Silicone AS949 (AS949)",
+          "unit": "кг",
+          "temperature": "REF (5°C to 35°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 191
+        },
+        {
+          "name": "Silicone CM045",
+          "unit": "кг",
+          "temperature": "REF 5°C to 30°C (optimal range); avoid temperatures below -30°C or above 60°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 192
+        },
+        {
+          "name": "Silicone CM501 (CM501)",
+          "unit": "кг",
+          "temperature": "REF 5°C to 30°C (optimal range); avoid temperatures below -30°C or above 60°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 193
+        },
+        {
+          "name": "Silicone PT556 (PT556)",
+          "unit": "кг",
+          "temperature": "REF (5°C to 35°C (recommended range))",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 194
+        },
+        {
+          "name": "Silicone ДМ011 (DM011)",
+          "unit": "кг",
+          "temperature": "REF (5°C to 35°C (recommended range))",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 195
+        }
+      ]
+    },
+    {
+      "name": "Jinan Pengbo Biotechnology Co., Ltd",
+      "notes": "",
+      "source_row": 196,
+      "products": [
+        {
+          "name": "Hydroxyethyl Urea 50%",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), избегать замерзания",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "29241990.90",
+          "notes": "",
+          "source_row": 197
+        },
+        {
+          "name": "Betaine Monohydrate",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 198
+        }
+      ]
+    },
+    {
+      "name": "Hangzhou Jarsin Chemical Technology Co., Ltd.",
+      "notes": "",
+      "source_row": 199,
+      "products": [
+        {
+          "name": "JACATIS-1631 Cetrimonium chloride 30%",
+          "unit": "кг",
+          "temperature": "НИЖЕ 20°C (из-за температуры вспышки 20.6°C",
+          "adr": "UN 1760, class 8, PG II",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 200
+        },
+        {
+          "name": "JACATIS-BTAC Behentrimonium Chloride 80% IPA",
+          "unit": "кг",
+          "temperature": "Избегать нагрева выше 60°C",
+          "adr": "UN 1325",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 201
+        },
+        {
+          "name": "JACATIS-BTMS Behentrimonium Methosulfate 80%",
+          "unit": "кг",
+          "temperature": "Избегать нагрева выше 60°C",
+          "adr": "UN 3175",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 202
+        },
+        {
+          "name": "JANION-SCI Sodium Cocoyl Isethionate (Powder)",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 203
+        },
+        {
+          "name": "JANONIS-PKOS Stearamidopropyl Dimethylamine",
+          "unit": "кг",
+          "temperature": "Избегать нагрева выше 50°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 204
+        }
+      ]
+    },
+    {
+      "name": "FOSHAN WIN LONG ( KIYU NEW MATERIAL)",
+      "notes": "",
+      "source_row": 205,
+      "products": [
+        {
+          "name": "Astaxanthin",
+          "unit": "кг",
+          "temperature": ">0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 206
+        },
+        {
+          "name": "KY-CAB-35",
+          "unit": "кг",
+          "temperature": ">0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 207
+        },
+        {
+          "name": "KY-HSTYLE-G50",
+          "unit": "кг",
+          "temperature": ">0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 208
+        },
+        {
+          "name": "KY-J14-P Guar hydroxypropyl trimonium chloride",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 209
+        },
+        {
+          "name": "KY-JR400 Polyquaternium-10",
+          "unit": "кг",
+          "temperature": "при минусе не везти",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 210
+        },
+        {
+          "name": "KY-MF-1 ACRYLATES COPOLYMER",
+          "unit": "кг",
+          "temperature": ">0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 211
+        },
+        {
+          "name": "KY-OP-301 Styrene/Acrylates Copolymer",
+          "unit": "кг",
+          "temperature": ">0°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 212
+        },
+        {
+          "name": "KY-S-18 Stearamidopropyl Dimethylamine",
+          "unit": "кг",
+          "temperature": "Избегать нагрева выше 65°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 213
+        },
+        {
+          "name": "KY-SCI-80",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 214
+        }
+      ]
+    },
+    {
+      "name": "Wellgreen Technology Co.,Ltd",
+      "notes": "",
+      "source_row": 215,
+      "products": [
+        {
+          "name": "Chicory Inulin 90%",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15～22°C) away from light.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 216
+        },
+        {
+          "name": "Vitamin B6",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15～22°C) away from light.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 217
+        },
+        {
+          "name": "Vitamin B3 (Niacin)",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15～22°C) away from light.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 218
+        },
+        {
+          "name": "Vitamin B1 (Thiamine Hydrochloride) 98,5%",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15～22°C) away from light.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 219
+        },
+        {
+          "name": "VITAMIN A ACETATE POWDER",
+          "unit": "кг",
+          "temperature": "Refrigerated section (2～8℃)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 220
+        },
+        {
+          "name": "Vitamin B12 (Cyanocobalamin) 1%",
+          "unit": "кг",
+          "temperature": "Refrigerated section (2～8℃)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 221
+        },
+        {
+          "name": "Vitamin B2 98%",
+          "unit": "кг",
+          "temperature": "Store at room temperature (15～22°C) away from light.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 222
+        }
+      ]
+    },
+    {
+      "name": "Wuhu Huahai (Использовать этот)",
+      "notes": "",
+      "source_row": 223,
+      "products": [
+        {
+          "name": "Methyl paraben (crystal)",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 224
+        },
+        {
+          "name": "Allantoin",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 225
+        },
+        {
+          "name": "PROPYL PARABEN (crystal)",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 226
+        }
+      ]
+    },
+    {
+      "name": "Ashland Inc.",
+      "notes": "",
+      "source_row": 227,
+      "products": [
+        {
+          "name": "Euxyl K100",
+          "unit": "кг",
+          "temperature": "Не замораживать (точка замерзания -18°C)! Беречь от нагрева и солнечного света.",
+          "adr": "UN 1760",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 228
+        }
+      ]
+    },
+    {
+      "name": "Stella Lanolines S.A.",
+      "notes": "",
+      "source_row": 229,
+      "products": [
+        {
+          "name": "Lanoline Stellux AIPF",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), Избегать нагрева выше 36°C, плавится",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "вет сертификат",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 230
+        }
+      ]
+    },
+    {
+      "name": "JIAXING ZANYU TECHNOLOGY DEVELOPMENT CO., LTD.",
+      "notes": "",
+      "source_row": 231,
+      "products": [
+        {
+          "name": "SODIUM LAURYL ETHER SULFATE (N2EO) SLES 70%",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 232
+        }
+      ]
+    },
+    {
+      "name": "Pritty Cosmetic",
+      "notes": "",
+      "source_row": 233,
+      "products": [
+        {
+          "name": "Clareium 064",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 234
+        },
+        {
+          "name": "Clareium 100SW",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 235
+        },
+        {
+          "name": "Clareium 100N",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 236
+        },
+        {
+          "name": "Clareium 120 N( Silver White 8220)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 237
+        },
+        {
+          "name": "Clareium 14G1",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 238
+        },
+        {
+          "name": "Clareium 1680",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 239
+        },
+        {
+          "name": "Clareium 205",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 240
+        },
+        {
+          "name": "Clareium 23S1",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 241
+        },
+        {
+          "name": "Clareium 24G1",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 242
+        },
+        {
+          "name": "Clareium 300 (Gold Luster 8G00)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 243
+        },
+        {
+          "name": "Clareium 3305",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 244
+        },
+        {
+          "name": "Clareium 3307",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 245
+        },
+        {
+          "name": "Clareium 3310",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 246
+        },
+        {
+          "name": "Clareium 3365",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 247
+        },
+        {
+          "name": "Clareium 34G1",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 248
+        },
+        {
+          "name": "Clareium 44G1",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 249
+        },
+        {
+          "name": "Clareium 500",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 250
+        },
+        {
+          "name": "Clareium 6135",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 251
+        },
+        {
+          "name": "Clareium 6205",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 252
+        },
+        {
+          "name": "Clareium 6315",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 253
+        },
+        {
+          "name": "Clareium 63S1 (Prismatic 63S1)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 254
+        },
+        {
+          "name": "Clareium 6500",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 255
+        },
+        {
+          "name": "Clareium 6530",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 256
+        },
+        {
+          "name": "Clareium 7205",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 257
+        },
+        {
+          "name": "Clareium 7415",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 258
+        },
+        {
+          "name": "Clareium 7500",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 259
+        },
+        {
+          "name": "Clareium 8003",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 260
+        },
+        {
+          "name": "Clareium 8011",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 261
+        },
+        {
+          "name": "Clareium 8012",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 262
+        },
+        {
+          "name": "Clareium 8013",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 263
+        },
+        {
+          "name": "Clareium SS-001",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 264
+        },
+        {
+          "name": "Clareium SS-001S",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 265
+        }
+      ]
+    },
+    {
+      "name": "Chemspec Chemicals Pvt .Ltd",
+      "notes": "",
+      "source_row": 266,
+      "products": [
+        {
+          "name": "CHEM DHHB",
+          "unit": "кг",
+          "temperature": "температура плавления 54°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 267
+        },
+        {
+          "name": "CHEM HMS (Homosalate)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 268
+        },
+        {
+          "name": "CHEM L150 / EHT",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 269
+        },
+        {
+          "name": "CHEM S (Tinosorb S)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 270
+        },
+        {
+          "name": "CHEM-1789 (Avobenzone)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 271
+        },
+        {
+          "name": "OCR (OСTOCRYLENE)",
+          "unit": "кг",
+          "temperature": "точка замерзания -25°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 272
+        },
+        {
+          "name": "OMCX (Octyl Methoxy Cinnamate)",
+          "unit": "кг",
+          "temperature": "No restrictions",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 273
+        },
+        {
+          "name": "Tinosorb M (CHEM MBBT S)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 274
+        }
+      ]
+    },
+    {
+      "name": "Uni-Powder (Shanghai Co-Fun Biotech)",
+      "notes": "",
+      "source_row": 275,
+      "products": [
+        {
+          "name": "07# Titanium dioxide",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 276
+        },
+        {
+          "name": "ITD 7902 (pigment mixture)",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 277
+        },
+        {
+          "name": "UNI-ASO-001",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 278
+        },
+        {
+          "name": "UNI-Nylon 113",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 279
+        },
+        {
+          "name": "UNI-PMMA",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 280
+        },
+        {
+          "name": "UNI-PMMA 85",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 281
+        },
+        {
+          "name": "UNI-TO-AL 08SA",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 282
+        },
+        {
+          "name": "UNI-XSorb 5581",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 283
+        },
+        {
+          "name": "Zn-AS 6800",
+          "unit": "кг",
+          "temperature": "хранение <45°C",
+          "adr": "UN 3077",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 284
+        }
+      ]
+    },
+    {
+      "name": "GREENPHYT",
+      "notes": "",
+      "source_row": 285,
+      "products": [
+        {
+          "name": "Apricot PhytPeel 1000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 286
+        },
+        {
+          "name": "Apricot PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 287
+        },
+        {
+          "name": "Bamboo Charcoal Micro",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 288
+        },
+        {
+          "name": "Bamboo Charcoal PhytMic",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 289
+        },
+        {
+          "name": "Bamboo Phyt Peel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 290
+        },
+        {
+          "name": "Bamboo PhytPeel 200",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 291
+        },
+        {
+          "name": "Black Currant PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 292
+        },
+        {
+          "name": "Bruyere Phyt Peel Flower",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 293
+        },
+        {
+          "name": "Chia PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 294
+        },
+        {
+          "name": "Coconut PhytPeel 1000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 295
+        },
+        {
+          "name": "Coconut PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 296
+        },
+        {
+          "name": "Coffee PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 297
+        },
+        {
+          "name": "Corindon Phyt Peel 100",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 298
+        },
+        {
+          "name": "Corindon PhytPeel 300",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 299
+        },
+        {
+          "name": "Corindon PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 300
+        },
+        {
+          "name": "Cranberry PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 301
+        },
+        {
+          "name": "Ghassoul PhytPowder 300",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 302
+        },
+        {
+          "name": "Green Rhyolite PhytPeel 300",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 303
+        },
+        {
+          "name": "Green Tea PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 304
+        },
+        {
+          "name": "Kiwi Seed PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 305
+        },
+        {
+          "name": "Lemongrass PhytPell 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 306
+        },
+        {
+          "name": "Luffa Phyt Peel 500 Natural",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 307
+        },
+        {
+          "name": "Luffa PhytPeel 1000 W Green",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 308
+        },
+        {
+          "name": "Luffa PhytPeel 1000 W Red",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 309
+        },
+        {
+          "name": "Lychee Phyt Peel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 310
+        },
+        {
+          "name": "NatCell PhytPeel 1000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 311
+        },
+        {
+          "name": "NatCell PhytPeel 300",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 312
+        },
+        {
+          "name": "Natsil PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 313
+        },
+        {
+          "name": "Oat PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 314
+        },
+        {
+          "name": "Orange PhytPeel 500",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 315
+        },
+        {
+          "name": "Raspberry PhytPeel 1000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 316
+        },
+        {
+          "name": "Raspberry PhytPeel 2000",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 317
+        },
+        {
+          "name": "Rhyolite PhytPeel 200",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 318
+        },
+        {
+          "name": "Rhyolite PhytPeel 75",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 319
+        },
+        {
+          "name": "Rice PhytMic",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 320
+        }
+      ]
+    },
+    {
+      "name": "Henan Fumei Bio-technology Co.,Ltd",
+      "notes": "",
+      "source_row": 321,
+      "products": [
+        {
+          "name": "Synthetic Beeswax 3001",
+          "unit": "кг",
+          "temperature": "Drop Point 61–66°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 322
+        }
+      ]
+    },
+    {
+      "name": "Hugestone Enterprise CO.,LTD.",
+      "notes": "",
+      "source_row": 323,
+      "products": [
+        {
+          "name": "LACTIC ACID 80% EXCELLENT FOOD GRADE",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 324
+        }
+      ]
+    },
+    {
+      "name": "Itrade Chemical (Jiangsu) CO, Ltd",
+      "notes": "",
+      "source_row": 325,
+      "products": [
+        {
+          "name": "Tween-80",
+          "unit": "кг",
+          "temperature": "Беречь от мороза, хранить отдельно от окислителей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 326
+        },
+        {
+          "name": "Tween 20",
+          "unit": "кг",
+          "temperature": "Беречь от мороза, хранить отдельно от окислителей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 327
+        }
+      ]
+    },
+    {
+      "name": "Tianjin Boai NKY  International Ltd.",
+      "notes": "User:\nпоследняя поставка термо по результатам теста",
+      "source_row": 328,
+      "products": [
+        {
+          "name": "PolyViscol K30",
+          "unit": "кг",
+          "temperature": "REF последняя поставка термо по результатам теста",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "3905910000",
+          "notes": "",
+          "source_row": 329
+        },
+        {
+          "name": "PolyViscol VA64W",
+          "unit": "кг",
+          "temperature": "REF последняя поставка термо по результатам теста",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "3905910000",
+          "notes": "",
+          "source_row": 330
+        },
+        {
+          "name": "Orarez W-100P",
+          "unit": "кг",
+          "temperature": "REF последняя поставка термо по результатам теста",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "3905910000",
+          "notes": "",
+          "source_row": 331
+        }
+      ]
+    },
+    {
+      "name": "THE CHEMIE HUB SDN BHD (CIDOL?)",
+      "notes": "",
+      "source_row": 332,
+      "products": [
+        {
+          "name": "Feelz GO 310",
+          "unit": "кг",
+          "temperature": "Температура обращения: ≥10˚C выше точки плавления.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 333
+        },
+        {
+          "name": "Feelz IM 313",
+          "unit": "кг",
+          "temperature": "Температура обращения: ≥10˚C выше точки плавления.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 334
+        },
+        {
+          "name": "Feelz IP 312",
+          "unit": "кг",
+          "temperature": "Температура обращения: ≥10˚C выше точки плавления.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 335
+        },
+        {
+          "name": "Naturaz GO 218",
+          "unit": "кг",
+          "temperature": "Температура обращения: ≥10˚C выше точки плавления.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 336
+        },
+        {
+          "name": "Reflez DPHS 30",
+          "unit": "кг",
+          "temperature": "Температура обращения: ≥10˚C выше точки плавления.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 337
+        }
+      ]
+    },
+    {
+      "name": "Unionchem Co.,Ltd.",
+      "notes": "",
+      "source_row": 338,
+      "products": [
+        {
+          "name": "HEC HB30",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 339
+        },
+        {
+          "name": "Xanthan Gum AP-AST",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 340
+        }
+      ]
+    },
+    {
+      "name": "Soliance S.A.",
+      "notes": "",
+      "source_row": 341,
+      "products": [
+        {
+          "name": "EASYLIANCE IO, SO_EAS IO",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 342
+        },
+        {
+          "name": "EASYLIANCE ST Easy, SO_EAS",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 343
+        },
+        {
+          "name": "EAU DE SOURCE MARINE ST EAU DSM",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 344
+        },
+        {
+          "name": "GLOSSYLIANCE ST Glos’Ce, SO_GLOSS",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "UN 3265",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 345
+        },
+        {
+          "name": "HYALUSPHERE PF ST Hual PF, SP_HAPPF",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 346
+        },
+        {
+          "name": "HYDRINTENSE ST Hydr_se, SO_HYDR",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 347
+        },
+        {
+          "name": "Neossance Hemisqualane",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 348
+        },
+        {
+          "name": "OCALINE PF ST OPF, SM_OCAPF",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 349
+        },
+        {
+          "name": "PRIMALHYAL 50, SO_PRIM50",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 350
+        },
+        {
+          "name": "RESISTHYAL ST RESH, SO_RES",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 351
+        },
+        {
+          "name": "SINODOR CQ ST SCQ",
+          "unit": "кг",
+          "temperature": "нет мсдс на сайте",
+          "adr": "нет мсдс на сайте",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 352
+        },
+        {
+          "name": "SPHERULITE R10 ST SR10, SP_R10",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 353
+        },
+        {
+          "name": "Stimulhyal",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 354
+        },
+        {
+          "name": "STIMULHYAL, SO_STI",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 355
+        },
+        {
+          "name": "VEGETAN DIHYDROXYACETONE CRISTAL ST VDC, SO_DHA",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 356
+        },
+        {
+          "name": "Yogurtene Balance CQ",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 357
+        },
+        {
+          "name": "ZANTHALENE MB ST Zanth MB",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 358
+        }
+      ]
+    },
+    {
+      "name": "Kangcare Bioindustry Co.,Ltd",
+      "notes": "",
+      "source_row": 359,
+      "products": [
+        {
+          "name": "Tocobest® Vitamin E Oil DL-alpha-Tocopheryl Acetate 98%",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 360
+        },
+        {
+          "name": "HyaPoly® Hyaluronic Acid",
+          "unit": "кг",
+          "temperature": "Оптимально при комнатной температуре (до 24°C), допустимо в холодильнике (2–8°C). Не замораживать",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 361
+        }
+      ]
+    },
+    {
+      "name": "Chang Chun Petrochemical  Co. Ltd.",
+      "notes": "",
+      "source_row": 362,
+      "products": [
+        {
+          "name": "Polyvinyl Alcohol BP-24",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 363
+        }
+      ]
+    },
+    {
+      "name": "Induchem AG",
+      "notes": "",
+      "source_row": 364,
+      "products": [
+        {
+          "name": "UNIMER U-151 ST UM151",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 365
+        },
+        {
+          "name": "Agefinity ST AgeF",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 366
+        },
+        {
+          "name": "Biogomm'age WD170 (ST B WD17)",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 367
+        },
+        {
+          "name": "BISABOLIFE ST Bis",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 368
+        },
+        {
+          "name": "ENDOTHELYOL ST Endo",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 369
+        },
+        {
+          "name": "Neodermyl ST Neoderm",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 370
+        },
+        {
+          "name": "NovHyal Biotech G ST NHBG",
+          "unit": "кг",
+          "temperature": "Refrigerated (2-10°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 371
+        },
+        {
+          "name": "UNIMER U-15 ST UM15",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 372
+        },
+        {
+          "name": "UNIPEARLS SBE ST UP SBE",
+          "unit": "кг",
+          "temperature": "Ambient / 10-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 373
+        },
+        {
+          "name": "UNITAMURON H-22 ST Uni H22",
+          "unit": "кг",
+          "temperature": "Ambient / 15-30°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 374
+        }
+      ]
+    },
+    {
+      "name": "Pritty Pearlescent Pigments",
+      "notes": "",
+      "source_row": 375,
+      "products": [
+        {
+          "name": "Iridesium 305М",
+          "unit": "кг",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 376
+        }
+      ]
+    },
+    {
+      "name": "LATRO KİMYA DIŞ TİCARET A.Ş.,",
+      "notes": "",
+      "source_row": 377,
+      "products": [
+        {
+          "name": "Cossil Q18",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 378
+        }
+      ]
+    },
+    {
+      "name": "AIVK CHEMICAL (SHANDONG)",
+      "notes": "",
+      "source_row": 379,
+      "products": [
+        {
+          "name": "1,3-Butyleneglycol",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 380
+        }
+      ]
+    },
+    {
+      "name": "Jubilant Life Sciences Limited",
+      "notes": "",
+      "source_row": 381,
+      "products": [
+        {
+          "name": "Niacinamide",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 382
+        }
+      ]
+    },
+    {
+      "name": "Henan Cinobee Bio Industry Co., Ltd",
+      "notes": "",
+      "source_row": 383,
+      "products": [
+        {
+          "name": "Candelilla Wax 027",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), защита от прямых солнечных лучей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 384
+        },
+        {
+          "name": "Carnauba Wax 028",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), защита от прямых солнечных лучей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 385
+        },
+        {
+          "name": "Castor Wax 031",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), защита от прямых солнечных лучей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 386
+        },
+        {
+          "name": "Rice Bran Wax 021",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), защита от прямых солнечных лучей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 387
+        },
+        {
+          "name": "Synthetic Wax 043H",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C), защита от прямых солнечных лучей",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 388
+        }
+      ]
+    },
+    {
+      "name": "CSPC Innovation Pharmaceutical Co., Ltd.",
+      "notes": "",
+      "source_row": 389,
+      "products": [
+        {
+          "name": "Caffeine Anhydrous",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 390
+        }
+      ]
+    },
+    {
+      "name": "Compañía Española de Algas Marinas S.A.",
+      "notes": "",
+      "source_row": 391,
+      "products": [
+        {
+          "name": "CEAMFIВRE 7000 SF",
+          "unit": "кг",
+          "temperature": "температура максимум 25°С и относительная влажность 60%.",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 392
+        },
+        {
+          "name": "CEAMFIВRE 7000 SF DA",
+          "unit": "кг",
+          "temperature": "температура максимум 25°С и относительная влажность 60%.",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 393
+        },
+        {
+          "name": "CEAMFIВRE 7000 F",
+          "unit": "кг",
+          "temperature": "температура максимум 25°С и относительная влажность 60%.",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 394
+        },
+        {
+          "name": "CEAMFIВRE 7000 F DA",
+          "unit": "кг",
+          "temperature": "температура максимум 25°С и относительная влажность 60%.",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 395
+        }
+      ]
+    },
+    {
+      "name": "DALIAN SINOBIO CHEMISTRY CO., LTD.",
+      "notes": "",
+      "source_row": 396,
+      "products": [
+        {
+          "name": "Bronopol (BNPD) (CAS 52-51-7)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "UN 3241",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 397
+        }
+      ]
+    },
+    {
+      "name": "HUBEI GREENHOME MATERIALS TECHNOLOGY, INC",
+      "notes": "",
+      "source_row": 398,
+      "products": [
+        {
+          "name": "Benzyl Alcohol 100-51-6",
+          "unit": "кг",
+          "temperature": "замерзает при -15°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 399
+        }
+      ]
+    },
+    {
+      "name": "SOPHIM",
+      "notes": "",
+      "source_row": 400,
+      "products": [
+        {
+          "name": "Sophim MC300",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 401
+        }
+      ]
+    },
+    {
+      "name": "Temix Oleo S.r.l.",
+      "notes": "",
+      "source_row": 402,
+      "products": [
+        {
+          "name": "Temest 125 LT EST 125",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 403
+        }
+      ]
+    },
+    {
+      "name": "Hebei LiWellso Biotech Co.,Limited",
+      "notes": "",
+      "source_row": 404,
+      "products": [
+        {
+          "name": "Magnesium Oxide",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 405
+        },
+        {
+          "name": "Ferrous Bisglycinate",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 406
+        }
+      ]
+    },
+    {
+      "name": "SHANGHAI SUNWISE CHEMICAL Co., Ltd.",
+      "notes": "",
+      "source_row": 407,
+      "products": [
+        {
+          "name": "D-Limonene (Food Grade) CAS 5989-27-5",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C) Flash point 50 °C",
+          "adr": "UN 2319",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 408
+        }
+      ]
+    },
+    {
+      "name": "Shandong GuanWei ChemCo. , Ltd",
+      "notes": "",
+      "source_row": 409,
+      "products": [
+        {
+          "name": "GUANWEI CHEM HEC HB30",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 410
+        }
+      ]
+    },
+    {
+      "name": "KURARAY CO., LTD.",
+      "notes": "",
+      "source_row": 411,
+      "products": [
+        {
+          "name": "ISOPRENE GLYCOL-S (IPG-S)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 412
+        },
+        {
+          "name": "3-Метокси-3-Метил-1-Бутанол",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 413
+        }
+      ]
+    },
+    {
+      "name": "CHANGSHA HEKING BIO—TECH СО., LTD",
+      "notes": "",
+      "source_row": 414,
+      "products": [
+        {
+          "name": "Valerian extract 0.2%",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 415
+        },
+        {
+          "name": "Indole-3-carbinol",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 416
+        },
+        {
+          "name": "Griffonia Extract (5-hydroxytryptophan 98%)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 417
+        }
+      ]
+    },
+    {
+      "name": "Nanovetores (Givaudan)",
+      "notes": "",
+      "source_row": 418,
+      "products": [
+        {
+          "name": "NV Eyelashes Eco",
+          "unit": "кг",
+          "temperature": "Ambient (15-30°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 419
+        }
+      ]
+    },
+    {
+      "name": "Henan Pengfei New Materials",
+      "notes": "",
+      "source_row": 420,
+      "products": [
+        {
+          "name": "PVP-K30",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 421
+        }
+      ]
+    },
+    {
+      "name": "HUBEI Zhuangmei",
+      "notes": "",
+      "source_row": 422,
+      "products": [
+        {
+          "name": "Coated Malic Acid ZM-M175 (HZBT)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 423
+        }
+      ]
+    },
+    {
+      "name": "Silverline Chemicals",
+      "notes": "",
+      "source_row": 424,
+      "products": [
+        {
+          "name": "Natural Menthol Small Crystals",
+          "unit": "кг",
+          "temperature": "Ambient (15-30°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 425
+        }
+      ]
+    },
+    {
+      "name": "Guangdong Wincom Flavors & Fragrances Co., Ltd",
+      "notes": "",
+      "source_row": 426,
+      "products": [
+        {
+          "name": "BOUNTY COCONUT CV",
+          "unit": "кг",
+          "temperature": "LGK 12 - Non-combustible liquids, Flash point >120°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 427
+        },
+        {
+          "name": "RHF67699 ORANGE 4",
+          "unit": "кг",
+          "temperature": "LGK 3 - Flammable liquids, Flash point 51°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 428
+        },
+        {
+          "name": "STRAWBERRY",
+          "unit": "кг",
+          "temperature": "LGK 12 - Non-combustible liquids, Flash point 70°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 429
+        },
+        {
+          "name": "RHG70265 TANGO AND GLITTERS",
+          "unit": "кг",
+          "temperature": "LGK 12 - Non-combustible liquids, Flash point 94°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 430
+        },
+        {
+          "name": "RHA68594 COCONUT PASSION",
+          "unit": "кг",
+          "temperature": "Flash point 118°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 431
+        },
+        {
+          "name": "RHG68625 Tobacco Vanille",
+          "unit": "кг",
+          "temperature": "LGK 12 - Non-combustible liquids, Flash point >120°C",
+          "adr": "UN 3082",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 432
+        }
+      ]
+    },
+    {
+      "name": "PERA INGREDIENTS",
+      "notes": "",
+      "source_row": 433,
+      "products": [
+        {
+          "name": "JOJOBA OIL GOLD",
+          "unit": "кг",
+          "temperature": "Ambient (10-30°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 434
+        },
+        {
+          "name": "Jojoba Beads blue 20/60 mesh",
+          "unit": "кг",
+          "temperature": "< 40 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 435
+        },
+        {
+          "name": "Jojoba Beads white 40/60 mesh",
+          "unit": "кг",
+          "temperature": "< 40 °C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 436
+        }
+      ]
+    },
+    {
+      "name": "ANKIN PULPS & BOARDS PVT.LTD.",
+      "notes": "",
+      "source_row": 437,
+      "products": [
+        {
+          "name": "Mannitol 100 SD EP",
+          "unit": "кг",
+          "temperature": "Ambient (10-30°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 438
+        }
+      ]
+    },
+    {
+      "name": "Dongguan Dongmei Food Co. Ltd",
+      "notes": "",
+      "source_row": 439,
+      "products": [
+        {
+          "name": "ACETYLATED DISTARCH ADIPATE Е1422 DM-2030",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 440
+        },
+        {
+          "name": "ACETYLATED DISTARCH ADIPATE Е1422 DM-751",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 441
+        }
+      ]
+    },
+    {
+      "name": "J2KBIO CO., LTD",
+      "notes": "",
+      "source_row": 442,
+      "products": [
+        {
+          "name": "Hyaluronan 16 Multi-Complex",
+          "unit": "кг",
+          "temperature": "Ambient (1-35°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 443
+        },
+        {
+          "name": "Vita 8 Complex",
+          "unit": "кг",
+          "temperature": "Ambient (0-35°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 444
+        },
+        {
+          "name": "Peptide 15 Complex",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 445
+        }
+      ]
+    },
+    {
+      "name": "Shenzhen BST Science & Technology Co., Ltd",
+      "notes": "",
+      "source_row": 446,
+      "products": [
+        {
+          "name": "Bis-aminopropyl diglycol dimaleate (BADD)",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 447
+        }
+      ]
+    },
+    {
+      "name": "Ankit Pulps And Boards Pvt Ltd.",
+      "notes": "",
+      "source_row": 448,
+      "products": [
+        {
+          "name": "Calcium Stearate ЕР",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "29157090",
+          "notes": "",
+          "source_row": 449
+        },
+        {
+          "name": "Magnesium Stearate ЕР",
+          "unit": "кг",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "29157090",
+          "notes": "",
+          "source_row": 450
+        },
+        {
+          "name": "MANNITOL 100 SD EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29054300",
+          "notes": "",
+          "source_row": 451
+        },
+        {
+          "name": "MICCEL 101 Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 452
+        },
+        {
+          "name": "MICCEL 102 Microcrystalline cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 453
+        },
+        {
+          "name": "MICCEL 105 Microcrystalline cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 454
+        },
+        {
+          "name": "MICCEL 112 Microcrystalline cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 455
+        },
+        {
+          "name": "MICCEL 113 Microcrystalline cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 456
+        },
+        {
+          "name": "MICCEL 200 Microcrystalline cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 457
+        },
+        {
+          "name": "MICCEL 302 Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 458
+        },
+        {
+          "name": "MICCEL 1000 Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 459
+        },
+        {
+          "name": "MICCEL 102-BD Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 460
+        },
+        {
+          "name": "MICCEL-CMC: 501 Microcrystalline cellulose and Carboxymethlyne cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 461
+        },
+        {
+          "name": "MICCEL-P Powdered cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 462
+        },
+        {
+          "name": "MICCEL-S 101 Silicified Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 463
+        },
+        {
+          "name": "MICCEL-S 102 Silicified Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 464
+        },
+        {
+          "name": "MICCEL-S 112 Silicified Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 465
+        },
+        {
+          "name": "MICCEL-S 102 HD Silicified Microcrystalline cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 466
+        },
+        {
+          "name": "MICCEL-CMC: 591 Microcrystalline cellulose and Carboxymethlyne cellulose EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 467
+        },
+        {
+          "name": "MICCEL-CMC: 581 Microcrystalline cellulose and Carboxymethlyne cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 468
+        },
+        {
+          "name": "MICCEL-CMC: 611 Microcrystalline cellulose and Carboxymethlyne cellulose  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39129090",
+          "notes": "",
+          "source_row": 469
+        },
+        {
+          "name": "CIMCEL Carboxymethlyne cellulose Sodium  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39123100",
+          "notes": "",
+          "source_row": 470
+        },
+        {
+          "name": "CICSEL Croscarmellose sodium  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "39123100",
+          "notes": "",
+          "source_row": 471
+        },
+        {
+          "name": "MAGSTEL Magnesium stearate  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29157090",
+          "notes": "",
+          "source_row": 472
+        },
+        {
+          "name": "CALSTEL Calcium stearate  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29157090",
+          "notes": "",
+          "source_row": 473
+        },
+        {
+          "name": "CALSPARK Calcium silicate  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "28399090",
+          "notes": "",
+          "source_row": 474
+        },
+        {
+          "name": "STACLUB Stearic acid   EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "38231100",
+          "notes": "",
+          "source_row": 475
+        },
+        {
+          "name": "STARGLAZE Pregelatinized starch  EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "35051090",
+          "notes": "",
+          "source_row": 476
+        },
+        {
+          "name": "MANNIPRIME Mannitol 200 SD EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29054300",
+          "notes": "",
+          "source_row": 477
+        },
+        {
+          "name": "MANNIPRIME Mannitol 100 SD EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29054300",
+          "notes": "",
+          "source_row": 478
+        },
+        {
+          "name": "MANNIPRIME Mannitol standard EP",
+          "unit": "",
+          "temperature": "",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "29054300",
+          "notes": "",
+          "source_row": 479
+        }
+      ]
+    },
+    {
+      "name": "Laserson S.A.",
+      "notes": "",
+      "source_row": 480,
+      "products": [
+        {
+          "name": "Neossance Hemisqualane",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 481
+        }
+      ]
+    },
+    {
+      "name": "Hubei Grand Life Science & Technology Co.,Ltd",
+      "notes": "",
+      "source_row": 482,
+      "products": [
+        {
+          "name": "L-carnitine base",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 483
+        }
+      ]
+    },
+    {
+      "name": "Wuhan Grand Hoyo Co., Ltd.",
+      "notes": "",
+      "source_row": 484,
+      "products": [
+        {
+          "name": "L-ARGININE",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 485
+        }
+      ]
+    },
+    {
+      "name": "Wuxi AccoBio Biotech Inc. (Seller)",
+      "notes": "",
+      "source_row": 486,
+      "products": [
+        {
+          "name": "Troxerutin",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "UN2924",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 487
+        },
+        {
+          "name": "Vitamin B2 Riboflavin 5’-Phosphate Sodium",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 488
+        },
+        {
+          "name": "Vitamin B6 (Pyridoxine Hcl)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 489
+        },
+        {
+          "name": "Vitamin B12 Cyanocobalamin 1%",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 490
+        }
+      ]
+    },
+    {
+      "name": "Hangzhou Rebtech Novel Material Co",
+      "notes": "",
+      "source_row": 491,
+      "products": [
+        {
+          "name": "Trehalose",
+          "unit": "кг",
+          "temperature": "оптимальное хранение +4°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 492
+        },
+        {
+          "name": "REBTIDE PT38",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 493
+        }
+      ]
+    },
+    {
+      "name": "Guangzhou Shou YI Research New Materials CO., LTD",
+      "notes": "",
+      "source_row": 494,
+      "products": [
+        {
+          "name": "Bis-Aminopropyl Diglycol Dimaleate 50%",
+          "unit": "кг",
+          "temperature": "Максимум 25°C",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 495
+        }
+      ]
+    },
+    {
+      "name": "Nanovetores Tecnologia S.A.",
+      "notes": "",
+      "source_row": 496,
+      "products": [
+        {
+          "name": "Nanovetor Vitamina C",
+          "unit": "л",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 497
+        },
+        {
+          "name": "NV Hyalocollagreen IF/ALOС G",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 498
+        }
+      ]
+    },
+    {
+      "name": "Plimon Global SLU",
+      "notes": "",
+      "source_row": 499,
+      "products": [
+        {
+          "name": "OLIK OLIVE SQUALANE",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 500
+        }
+      ]
+    },
+    {
+      "name": "HENAN JINDAN LACTIC ACID TECHNOLOGY CO.,LTD",
+      "notes": "",
+      "source_row": 501,
+      "products": [
+        {
+          "name": "JINDAN LC (mix of lactic acid and citric acid)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 502
+        }
+      ]
+    },
+    {
+      "name": "HRS Co.,Ltd.",
+      "notes": "",
+      "source_row": 503,
+      "products": [
+        {
+          "name": "HRC-EF1205",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 504
+        }
+      ]
+    },
+    {
+      "name": "Hebei Yunsheng Biotechnology Co.,Ltd",
+      "notes": "",
+      "source_row": 505,
+      "products": [
+        {
+          "name": "Sodium Saccharin",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 506
+        }
+      ]
+    },
+    {
+      "name": "Shandong Luning Pharmaceutical Co., Ltd",
+      "notes": "",
+      "source_row": 507,
+      "products": [
+        {
+          "name": "CREATINE MONOHYDRATE (200 mesh)",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 508
+        }
+      ]
+    },
+    {
+      "name": "Indena SpA",
+      "notes": "",
+      "source_row": 509,
+      "products": [
+        {
+          "name": "ESCIN FREE ACID",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "UN 3077",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 510
+        },
+        {
+          "name": "CENTELLA ASIATICA HETEROSIDES",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 511
+        }
+      ]
+    },
+    {
+      "name": "Naturex",
+      "notes": "",
+      "source_row": 512,
+      "products": [
+        {
+          "name": "CRANBERRY OIL REFINED",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 513
+        }
+      ]
+    },
+    {
+      "name": "DJC CO., LTD.",
+      "notes": "",
+      "source_row": 514,
+      "products": [
+        {
+          "name": "Dibutyl Lauroyl Glutamide DJ LG",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 515
+        },
+        {
+          "name": "Dibutyl Ethylhexanoyl Glutamide DJ EG",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 516
+        }
+      ]
+    },
+    {
+      "name": "Provital S.A.",
+      "notes": "",
+      "source_row": 517,
+      "products": [
+        {
+          "name": "MOISTURIZING FACTOR H.GL. - M.S. 32860",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "38249992",
+          "notes": "",
+          "source_row": 518
+        },
+        {
+          "name": "Apple Vinegar 82320",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "сертификат о происхождении",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 519
+        },
+        {
+          "name": "RASPBERRY VINEGAR SCONS 82220",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "сертификат о происхождении",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 520
+        },
+        {
+          "name": "QUASSIA VINEGAR M.S. 82390",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "сертификат о происхождении",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 521
+        },
+        {
+          "name": "TEA TREE OIL",
+          "unit": "",
+          "temperature": "Flash point: 58ºC",
+          "adr": "UN1197, class 3, PG III",
+          "non_tariff_measures": "нет",
+          "hs_code": "33012941",
+          "notes": "",
+          "source_row": 522
+        },
+        {
+          "name": "VITAMIN F - GLYCERIC ESTER",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "15159060",
+          "notes": "",
+          "source_row": 523
+        },
+        {
+          "name": "HAMAMELIS EXTRACT H.GL.-M.S.",
+          "unit": "",
+          "temperature": "Melting point/freezing point: no data",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 524
+        },
+        {
+          "name": "GRAPE EXTRACT GNBN",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 525
+        },
+        {
+          "name": "CRANBERRY EXTRACT GNBN",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 526
+        },
+        {
+          "name": "KERAMARE™",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 527
+        },
+        {
+          "name": "DERMASOOTH™",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 528
+        },
+        {
+          "name": "TRIKENOL™ PLUS",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "13021970",
+          "notes": "",
+          "source_row": 529
+        },
+        {
+          "name": "PURESKIN NNSN",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "25030090",
+          "notes": "",
+          "source_row": 530
+        },
+        {
+          "name": "MULTIMINERAL COMPLEX II WNGN",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "28273985",
+          "notes": "",
+          "source_row": 531
+        },
+        {
+          "name": "EXFO-AMBER",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "25309000",
+          "notes": "",
+          "source_row": 532
+        },
+        {
+          "name": "THERMAL MUDS (OLIGOELEMENTS)",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "25084000",
+          "notes": "",
+          "source_row": 533
+        },
+        {
+          "name": "THERMAL MUDS (SULPHUR) (5Kg)",
+          "unit": "",
+          "temperature": "Surround temperature",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "25084000",
+          "notes": "",
+          "source_row": 534
+        }
+      ]
+    },
+    {
+      "name": "XJY",
+      "notes": "",
+      "source_row": 535,
+      "products": [
+        {
+          "name": "XJY-8208",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 536
+        }
+      ]
+    },
+    {
+      "name": "Zhejiang Mediclne Co (ZMC)",
+      "notes": "",
+      "source_row": 537,
+      "products": [
+        {
+          "name": "Vitamin E Acetate 98% in Oil",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 538
+        }
+      ]
+    },
+    {
+      "name": "Zhangjiagang Specom Biochemical Co.,Ltd",
+      "notes": "",
+      "source_row": 539,
+      "products": [
+        {
+          "name": "L-Arginine",
+          "unit": "кг",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 540
+        }
+      ]
+    },
+    {
+      "name": "Shanghai GREAF Biotech Co.,Ltd.",
+      "notes": "",
+      "source_row": 541,
+      "products": [
+        {
+          "name": "Gwhite α-ABT",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 542
+        }
+      ]
+    },
+    {
+      "name": "Plamed Green Science Group",
+      "notes": "",
+      "source_row": 543,
+      "products": [
+        {
+          "name": "PCR® Zanthoxylum Bungeanum Extract",
+          "unit": "кг",
+          "temperature": "Ambient (powder)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 544
+        }
+      ]
+    },
+    {
+      "name": "SEIWA KASEI CO., LTD.",
+      "notes": "",
+      "source_row": 545,
+      "products": [
+        {
+          "name": "P.P.A.A.-С",
+          "unit": "кг",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 546
+        }
+      ]
+    },
+    {
+      "name": "ViabLife",
+      "notes": "",
+      "source_row": 547,
+      "products": [
+        {
+          "name": "Squalane",
+          "unit": "",
+          "temperature": "до 40°C - до 6 месяцев",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "возили",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 548
+        }
+      ]
+    },
+    {
+      "name": "EDENOR TECHNOLOGY",
+      "notes": "",
+      "source_row": 549,
+      "products": [
+        {
+          "name": "EDENOR® ST 1 MY (Stearic Acid)",
+          "unit": "",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 550
+        },
+        {
+          "name": "EDENOR® ST 05 H MY (Stearic Acid)",
+          "unit": "",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 551
+        },
+        {
+          "name": "EDENOR® ST 05 M MY (Stearic Acid)",
+          "unit": "",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 552
+        },
+        {
+          "name": "EDENOR® ST 05 MY (Stearic Acid)",
+          "unit": "",
+          "temperature": "Ambient (15-25°C)",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 553
+        },
+        {
+          "name": "EDENOR® ST 05 MY BD (Stearic Acid)",
+          "unit": "",
+          "temperature": "нет мсдс",
+          "adr": "нет мсдс",
+          "non_tariff_measures": "возили",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 554
+        },
+        {
+          "name": "EMERCOL C16-18 30:70 MY PS (Cetyl stearyl alcohol 30:70)",
+          "unit": "",
+          "temperature": "Температура хранения жидкости составляет 55 °C в атмосфере азота, а температура для переливания продукта поддерживается на уровне 60 °C.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "возили",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 555
+        }
+      ]
+    },
+    {
+      "name": "Prodor",
+      "notes": "User:\nЗдесь оговариваем с Мартиной о большом количестве сухого льда, чтобы не искать отдельно рефрижератор на минусовую температуру.",
+      "source_row": 556,
+      "products": [
+        {
+          "name": "Ферментные препараты животного происхождения",
+          "unit": "",
+          "temperature": "REF Хранение: 0 +4 Перевозка 0 +4",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 557
+        },
+        {
+          "name": "Лиофилизированные заквасоные культуры",
+          "unit": "",
+          "temperature": "REF Хранение: минус 18 Перевозка: 0 +2 (сроком не более 14 дней);",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 558
+        },
+        {
+          "name": "Глубокозамороженные заквасочные культуры",
+          "unit": "",
+          "temperature": "REF Хранение: минус 45 Перевозка: в пенопластовых коробах с сухим льдом – 0 +2 (сроком не более 10 дней).",
+          "adr": "",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 559
+        }
+      ]
+    },
+    {
+      "name": "SUZHOU SUNLAND PHARMATECH CO.,LTD. (Bisor)",
+      "notes": "",
+      "source_row": 560,
+      "products": []
+    },
+    {
+      "name": "Sinerga",
+      "notes": "",
+      "source_row": 562,
+      "products": [
+        {
+          "name": "AZELOGLICINA",
+          "unit": "",
+          "temperature": "REF",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "нет",
+          "hs_code": "29224985",
+          "notes": "не замораживать",
+          "source_row": 563
+        },
+        {
+          "name": "DOLCEVIA",
+          "unit": "",
+          "temperature": "Продукт стабилен при хранении в нормальных условиях. Храните продукт в прохладном месте, защищенном от прямого света. Храните в герметичном контейнере.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "не замораживать",
+          "source_row": 564
+        },
+        {
+          "name": "LENIPHENOL RSPO-MB",
+          "unit": "",
+          "temperature": "REF",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "не замораживать",
+          "source_row": 565
+        },
+        {
+          "name": "VEROCHIC",
+          "unit": "",
+          "temperature": "Продукт стабилен при хранении в нормальных условиях. Храните продукт в прохладном месте, защищенном от прямого света. Храните в герметичном контейнере.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "не замораживать",
+          "source_row": 566
+        },
+        {
+          "name": "TRI-SOLVE P",
+          "unit": "",
+          "temperature": "Продукт стабилен при хранении в нормальных условиях. Храните продукт в прохладном месте, защищенном от прямого воздействия света, в герметичной упаковке. Для обеспечения надлежащей стабильности продукта храните его при температуре от 5 до 25 °C.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "не замораживать",
+          "source_row": 567
+        },
+        {
+          "name": "Ewocream",
+          "unit": "",
+          "temperature": "Продукт стабилен при хранении в нормальных условиях. Храните продукт в прохладном, защищенном от света месте. Используйте герметичную упаковку. Температура хранения должна составлять от 5°C до 35°C; не допускайте нагрева выше 50°C.",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "не замораживать",
+          "source_row": 568
+        }
+      ]
+    },
+    {
+      "name": "Givaudan",
+      "notes": "",
+      "source_row": 569,
+      "products": [
+        {
+          "name": "SINODOR CQ",
+          "unit": "",
+          "temperature": "Ambient 10-30°C (50-85°F) / Flash point > 120 °C / Melting point < -50 °C",
+          "adr": "UN3082 PGIII class 9",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 570
+        },
+        {
+          "name": "YOGURTENE BALANCE CQ (PFR) U/A",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Boiling point > 38 °C / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 571
+        },
+        {
+          "name": "UNIMER U-6",
+          "unit": "",
+          "temperature": "Ambient / 10-30°C (50-85°F) / Flash point - Not applicable / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 572
+        },
+        {
+          "name": "UNIMER U-15",
+          "unit": "",
+          "temperature": "Ambient / 10-30°C (50-85°F) / Flash point - Not applicable / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 573
+        },
+        {
+          "name": "STIMULHYAL (special)",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Boiling point - not determined / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 574
+        },
+        {
+          "name": "SOPHOLIANCE S",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Flash point > 100 °C / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 575
+        },
+        {
+          "name": "RESISTHYAL",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Flash point > 94 °C / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 576
+        },
+        {
+          "name": "PRIMALHYAL 50 LIFE",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Flash point - Not applicable",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 577
+        },
+        {
+          "name": "GLOSSYLIANCE",
+          "unit": "",
+          "temperature": "Ambient / 10-30°C (50-85°F) / Flash point > 100 °C Method / Melting point - not determined",
+          "adr": "UN3265 PGIII class 8",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 578
+        },
+        {
+          "name": "CRISTALHYAL",
+          "unit": "",
+          "temperature": "Store Refrigerate 2-10°C (35-50°F) / Flash point - Not applicable / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 579
+        },
+        {
+          "name": "AGEFINITY",
+          "unit": "",
+          "temperature": "Refrigerated 2-10°C (35-50°F) / Flash point > 100 °C / Melting point - not determined",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "cargo cannot freeze or boil.",
+          "source_row": 580
+        }
+      ]
+    },
+    {
+      "name": "DEZHOU HUIYANG BIOTECHNOLOGY",
+      "notes": "",
+      "source_row": 581,
+      "products": [
+        {
+          "name": "GLUCONO DELTA LACTONE (GDL)",
+          "unit": "",
+          "temperature": "нет",
+          "adr": "Not Regulated",
+          "non_tariff_measures": "",
+          "hs_code": "",
+          "notes": "",
+          "source_row": 582
+        }
+      ]
+    }
+  ]
+}

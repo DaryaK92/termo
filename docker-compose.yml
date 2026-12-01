@@ -1,0 +1,19 @@
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "${TERMO_BIND_ADDRESS:-127.0.0.1}:${TERMO_PORT:-8000}:8000"
+    environment:
+      TERMO_HOST: 0.0.0.0
+      TERMO_PORT: 8000
+      TERMO_ACCESS_KEY: "${TERMO_ACCESS_KEY:?Set a random TERMO_ACCESS_KEY in .env}"
+      TERMO_DB_PATH: /data/catalog.sqlite3
+      TERMO_BACKUP_DIR: /data/backups
+      TERMO_BACKUP_TIME: "${TERMO_BACKUP_TIME:-02:00}"
+      TERMO_BACKUP_RETENTION: "${TERMO_BACKUP_RETENTION:-30}"
+      TZ: "${TZ:-Europe/Minsk}"
+    volumes:
+      - termo-data:/data
+volumes:
+  termo-data:
