@@ -36,6 +36,9 @@ jobs:
           node --check desktop/main.js
           node --check desktop/settings-preload.js
           node --check desktop/settings.js
+          node --check server_desktop/main.js
+          node --check server_desktop/preload.js
+          node --check server_desktop/manager.js
           node --check web/app.js
       - name: Проверить пользовательские сценарии
         run: npm run test:ui
@@ -66,7 +69,7 @@ jobs:
           docker compose down -v
 
   windows-installer:
-    name: Сборка установщика для Windows x64
+    name: Установщик клиента для Windows x64
     needs: test
     runs-on: windows-latest
     steps:
@@ -101,7 +104,7 @@ jobs:
         shell: pwsh
         run: |
           $target = Join-Path $env:RUNNER_TEMP 'termo-smoke-install'
-          $installer = Start-Process -FilePath (Resolve-Path 'dist/Termo-setup.exe') -ArgumentList '/S', "/D=$target" -PassThru
+          $installer = Start-Process -FilePath (Resolve-Path 'dist/Termo-client-setup.exe') -ArgumentList '/S', "/D=$target" -PassThru
           if (-not $installer.WaitForExit(120000)) { Stop-Process -Id $installer.Id -Force; throw 'Installer timed out' }
           if ($installer.ExitCode -ne 0) { throw "Installer exited with $($installer.ExitCode)" }
           $exe = Join-Path $target 'Termo.exe'
@@ -113,8 +116,74 @@ jobs:
           if ($client.ExitCode -ne 0) { Get-Content $err; throw "Client smoke test exited with $($client.ExitCode)" }
       - uses: actions/upload-artifact@v4
         with:
-          name: termo-setup-windows-x64
-          path: dist/Termo-setup.exe
+          name: termo-client-setup-windows-x64
+          path: dist/Termo-client-setup.exe
+          if-no-files-found: error
+          retention-days: 30
+
+  windows-server-installer:
+    name: Установщик сервера для Windows x64
+    needs: test
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci --no-audit --no-fund
+      - run: python -m pip install pyinstaller==6.22.3
+      - name: Собрать автономный сервер и службу Windows
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Continue'
+          New-Item -ItemType Directory -Force build/windows, build/pyinstaller | Out-Null
+          python -m PyInstaller --noconfirm --clean --onedir --name TermoBackend --distpath build/windows --workpath build/pyinstaller/work --specpath build/pyinstaller --paths . --hidden-import server.__main__ --hidden-import server.restore --add-data 'server/data;server/data' --add-data 'web;web' windows/server_entry.py 2>&1 | Tee-Object -FilePath freeze-log.txt
+          if ($LASTEXITCODE -ne 0) {
+            $detail = ((Get-Content freeze-log.txt | Select-Object -Last 20) -join ' ').Replace('%','%25')
+            Write-Host "::error title=Сборка сервера::$detail"
+            exit 1
+          }
+          Move-Item build/windows/TermoBackend build/windows/backend
+          $framework = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319'
+          $csc = Join-Path $framework 'csc.exe'
+          $serviceReference = Join-Path $framework 'System.ServiceProcess.dll'
+          & $csc /nologo /target:exe /optimize+ /out:build/windows/TermoService.exe "/reference:$serviceReference" windows/TermoService.cs 2>&1 | Tee-Object -FilePath service-build-log.txt
+          if ($LASTEXITCODE -ne 0) {
+            $detail = ((Get-Content service-build-log.txt | Select-Object -Last 20) -join ' ').Replace('%','%25')
+            Write-Host "::error title=Сборка службы Windows::$detail"
+            exit 1
+          }
+      - name: Собрать установщик сервера
+        shell: pwsh
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+        run: |
+          $ErrorActionPreference = 'Continue'
+          npm run dist:server:win 2>&1 | Tee-Object -FilePath server-build-log.txt
+          $buildExitCode = $LASTEXITCODE
+          if ($buildExitCode -ne 0) {
+            $log = [regex]::Replace((Get-Content server-build-log.txt -Raw), '[ \t]{5,}', ' ')
+            $lines = $log -split "`r?`n"
+            $warnings = @($lines | Where-Object { $_ -match 'warning|error|failed|invalid|abort' } | Select-Object -Last 15)
+            foreach ($warning in $warnings) {
+              $details = $warning.Trim()
+              if ($details.Length -gt 3000) { $details = $details.Substring(0, 3000) }
+              $details = $details.Replace('%', '%25').Replace("`r", '%0D').Replace("`n", '%0A')
+              Write-Host "::error title=Сборка установщика сервера::$details"
+            }
+            exit $buildExitCode
+          }
+      - name: Проверить установку, службу, базу и копии
+        shell: pwsh
+        run: ./tests/windows-server-smoke.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: termo-server-setup-windows-x64
+          path: server-dist/Termo-server-setup.exe
           if-no-files-found: error
           retention-days: 30
 

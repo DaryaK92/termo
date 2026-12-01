@@ -1,0 +1,34 @@
+appId: by.termo.server
+productName: TermoServer
+artifactName: Termo-server-setup.${ext}
+directories:
+  output: server-dist
+extraMetadata:
+  main: server_desktop/main.js
+  name: termo-catalog-server
+files:
+  - server_desktop/**/*
+  - desktop/assets/icon.ico
+  - web/logo.svg
+  - package.json
+extraResources:
+  - from: build/windows/backend
+    to: backend
+  - from: build/windows/TermoService.exe
+    to: service/TermoService.exe
+win:
+  icon: desktop/assets/icon.ico
+  requestedExecutionLevel: requireAdministrator
+  target:
+    - target: nsis
+      arch: [x64]
+nsis:
+  oneClick: false
+  perMachine: true
+  allowToChangeInstallationDirectory: false
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: Termo Server
+  installerIcon: desktop/assets/icon.ico
+  uninstallerIcon: desktop/assets/icon.ico
+  include: windows/installer.nsh

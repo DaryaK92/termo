@@ -7,8 +7,9 @@
   "main": "desktop/main.js",
   "scripts": {
     "start": "electron .",
-    "test:ui": "node --test tests/ui.test.cjs",
-    "dist:win": "electron-builder --win nsis --x64 --publish never"
+    "test:ui": "node --test tests/ui.test.cjs tests/server-manager.test.cjs",
+    "dist:win": "electron-builder --win nsis --x64 --publish never",
+    "dist:server:win": "electron-builder --config windows/server-builder.yml --win nsis --x64 --publish never"
   },
   "devDependencies": {
     "electron": "45.5.0",
@@ -18,7 +19,7 @@
   "build": {
     "appId": "by.termo.catalog",
     "productName": "Termo",
-    "artifactName": "Termo-setup.${ext}",
+    "artifactName": "Termo-client-setup.${ext}",
     "directories": {
       "output": "dist"
     },

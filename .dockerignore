@@ -2,6 +2,7 @@
 .github
 node_modules
 dist
+server-dist
 build
 data
 .env

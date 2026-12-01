@@ -8,6 +8,7 @@
 # Generated artifacts and dependencies
 node_modules/
 dist/
+server-dist/
 build/
 .venv/
 .local/

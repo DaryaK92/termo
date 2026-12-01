@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Термо — управление сервером</title>
+  <link rel="stylesheet" href="manager.css">
+  <script src="manager.js" defer></script>
+</head>
+<body>
+  <header class="topbar"><div class="brand"><img src="../web/logo.svg" alt="" width="38" height="38"><div><strong>термо<span>.</span></strong><small>управление сервером</small></div></div><span class="admin-label"><span></span> АДМИНИСТРАТОР</span></header>
+  <main>
+    <div class="heading"><div><div class="eyebrow">ОБЩИЙ КАТАЛОГ ПРОДУКЦИИ</div><h1>Сервер каталога</h1><p>Подключения, база данных и резервные копии — в одном месте.</p></div><button id="refresh" type="button" class="button secondary">↻ Обновить</button></div>
+    <div id="loading" class="notice">Проверяем состояние сервера…</div>
+    <div id="error" class="error" role="alert" hidden></div>
+    <div id="content" hidden>
+      <section class="status-card"><div class="status-icon">◉</div><div class="status-text"><div class="status-title"><strong id="status-title">Проверка сервера</strong><span id="status-badge" class="badge">—</span></div><p id="status-description">Подключаемся к службе…</p></div><div class="status-buttons"><button id="start" class="button primary" type="button">Запустить</button><button id="restart" class="button secondary" type="button">Перезапустить</button><button id="stop" class="button secondary" type="button">Остановить</button></div></section>
+      <div class="columns">
+        <section class="card connection-card"><div class="card-heading"><div><div class="eyebrow">ДОСТУП ДЛЯ ПОЛЬЗОВАТЕЛЕЙ</div><h2>Подключение</h2></div><span class="card-icon">↗</span></div><p class="description">Передайте адрес и ключ пользователям клиентского приложения.</p>
+          <label class="field">Адрес сервера <span class="hint-inline">выберите адрес вашей локальной сети</span><select id="address"></select></label>
+          <div class="copy-row"><button id="copy-address" class="button subtle" type="button">Скопировать адрес</button><button id="open-catalog" class="button text" type="button">Открыть каталог ↗</button></div>
+          <label class="field key-field">Общий ключ доступа<input id="key" type="password" readonly autocomplete="off"></label>
+          <div class="copy-row"><button id="copy-key" class="button subtle" type="button">Скопировать ключ</button><button id="show-key" class="button text" type="button">Показать ключ</button></div>
+          <div class="security-note"><strong>Безопасность</strong><p>Ключ даёт доступ ко всем данным. Передавайте его безопасно. HTTP используйте только в доверенной сети или через VPN.</p></div>
+        </section>
+        <section class="card"><div class="card-heading"><div><div class="eyebrow">ДАННЫЕ НА СЕРВЕРЕ</div><h2>Резервные копии</h2></div><span class="card-icon amber">◷</span></div><p class="description">Копии создаются автоматически, пока этот компьютер включён и служба работает.</p>
+          <div class="info-item"><span>ПОСЛЕДНЯЯ КОПИЯ</span><strong id="last-backup">Пока нет</strong><small id="last-backup-time">—</small></div>
+          <div class="info-item"><span>ПАПКА КОПИЙ</span><strong id="backup-path" class="path"></strong></div>
+          <div class="stacked-actions"><button id="backup-now" class="button primary" type="button">Создать копию сейчас</button><button id="open-backups" class="button secondary" type="button">Открыть папку копий</button></div>
+          <p class="footnote">Храните дополнительные копии на другом устройстве: копия на этом диске не защитит от его повреждения.</p>
+        </section>
+      </div>
+      <section class="card settings-card"><div class="card-heading"><div><div class="eyebrow">НАСТРОЙКИ СЛУЖБЫ</div><h2>Параметры сервера</h2></div><span class="card-icon">⚙</span></div><p class="description">При изменении параметров служба будет перезапущена. Ключ доступа и база сохранятся.</p>
+        <form id="settings-form"><div class="settings-grid"><label class="field">Порт<input name="port" type="number" min="1024" max="65535" required></label><label class="field">Время ночной копии<input name="backup_time" type="time" required></label><label class="field">Хранить ежедневных копий<input name="backup_retention" type="number" min="1" max="3650" required></label></div><div class="settings-bottom"><p>Местное время этого компьютера</p><button class="button primary" type="submit">Сохранить и перезапустить</button></div></form>
+      </section>
+      <div class="footer"><span>База: <strong id="database-path"></strong></span><div><button id="open-data" type="button">Открыть данные</button><button id="open-logs" type="button">Журнал сервера</button></div></div>
+    </div>
+  </main>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
